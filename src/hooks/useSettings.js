@@ -33,5 +33,17 @@ export default function useSettings() {
     setSettings((current) => mergeSave(current, found));
   }, []);
 
-  return { settings, setSelectMode, setSpoilers, toggleItem, addSave };
+  // Forget the totals of the last imported save.
+  const clearStats = useCallback(() => {
+    setSettings((current) => ({ ...current, stats: null }));
+  }, []);
+
+  return {
+    settings,
+    setSelectMode,
+    setSpoilers,
+    toggleItem,
+    addSave,
+    clearStats,
+  };
 }

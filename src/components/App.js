@@ -42,7 +42,7 @@ function describeImport(found) {
 export default function App() {
   const [filter, setFilter] = useState("");
   const [importStatus, setImportStatus] = useState("");
-  const { settings, setSelectMode, setSpoilers, toggleItem, addSave } =
+  const { settings, setSelectMode, setSpoilers, toggleItem, addSave, clearStats } =
     useSettings();
 
   const perks = useMemo(() => data.perks.map(mapFilter(filter)), [filter]);
@@ -102,6 +102,13 @@ export default function App() {
     return () => document.removeEventListener("keydown", handler);
   }, []);
 
+  // Forget the totals, but only once the browser's own confirm agrees.
+  const handleClearStats = () => {
+    if (window.confirm("Clear the totals of the imported save?")) {
+      clearStats();
+    }
+  };
+
   return (
     <div className={styles.container}>
       <div className={styles.filter}>
@@ -130,6 +137,15 @@ export default function App() {
             <input type="file" multiple onChange={handleImport} />
             Import save
           </label>
+          <button
+            type="button"
+            className={styles.clear}
+            onClick={handleClearStats}
+            disabled={!settings.stats}
+            title="Forget the totals of the imported save"
+          >
+            Clear stats
+          </button>
         </div>
         {importStatus ? (
           <div className={styles.importStatus} role="status">

@@ -25,6 +25,25 @@ jest.mock("../icons.json", () => {
   };
 });
 
+// The totals of a stats file, as a previous import left them in localStorage.
+const savedStats = {
+  wins: 1,
+  deaths: 195,
+  streak: 0,
+  playtime: "41:55:40",
+  hp: 22553,
+  gold: 192115,
+  kills: 7721,
+  items: 1223,
+  places: 284,
+  heartContainers: 3,
+  best: { playtime: "2:43:45", hp: 545, gold: 164126, kills: 4871, streak: 1 },
+};
+
+function storeSavedStats() {
+  window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ stats: savedStats }));
+}
+
 const perkSelector = "#Perks-CRITICAL_HIT";
 const spellSelector = "#Spells-BOMB";
 const enemySelector = "#Enemies-sheep";
@@ -143,24 +162,7 @@ test("imports the unlocks of a save file into the progress", async () => {
 });
 
 test("shows the totals of the last imported save left of the search field", () => {
-  window.localStorage.setItem(
-    STORAGE_KEY,
-    JSON.stringify({
-      stats: {
-        wins: 1,
-        deaths: 195,
-        streak: 0,
-        playtime: "41:55:40",
-        hp: 22553,
-        gold: 192115,
-        kills: 7721,
-        items: 1223,
-        places: 284,
-        heartContainers: 3,
-        best: { playtime: "2:43:45", hp: 545, gold: 164126, kills: 4871, streak: 1 },
-      },
-    })
-  );
+  storeSavedStats();
 
   render(<App />);
 
@@ -180,6 +182,33 @@ test("shows no totals until a save is imported", () => {
   render(<App />);
 
   expect(screen.queryByRole("group", { name: "Save statistics" })).toBeNull();
+  // With nothing imported there is nothing to clear.
+  expect(screen.getByRole("button", { name: "Clear stats" }).disabled).toBe(true);
+});
+
+test("the clear button forgets the totals once the browser confirms", () => {
+  storeSavedStats();
+  const confirm = jest.spyOn(window, "confirm").mockReturnValue(true);
+
+  render(<App />);
+  fireEvent.click(screen.getByRole("button", { name: "Clear stats" }));
+
+  expect(confirm).toHaveBeenCalledTimes(1);
+  expect(screen.queryByRole("group", { name: "Save statistics" })).toBeNull();
+  expect(loadSettings().stats).toBeNull();
+  confirm.mockRestore();
+});
+
+test("the clear button keeps the totals when the browser asks and the answer is no", () => {
+  storeSavedStats();
+  const confirm = jest.spyOn(window, "confirm").mockReturnValue(false);
+
+  render(<App />);
+  fireEvent.click(screen.getByRole("button", { name: "Clear stats" }));
+
+  expect(screen.getByRole("group", { name: "Save statistics" })).toBeTruthy();
+  expect(loadSettings().stats.kills).toBe(7721);
+  confirm.mockRestore();
 });
 
 test("the spoilers checkbox reveals every entry and is persisted", () => {

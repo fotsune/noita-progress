@@ -146,6 +146,34 @@
   color: var(--active-yellow);
 }
 
+/* The clear control: a red button that wipes the totals of the imported save. */
+.clear {
+  all: unset;
+  box-sizing: border-box;
+  margin: 3px;
+  padding: 3px;
+  line-height: 1;
+  color: rgb(233, 120, 120);
+  background-color: rgb(48, 10, 10);
+  border: 3px solid rgb(150, 44, 44);
+  cursor: pointer;
+}
+
+.clear:hover:not(:disabled),
+.clear:focus-visible {
+  color: rgb(255, 217, 217);
+  background-color: rgb(104, 18, 18);
+  border-color: rgb(214, 58, 58);
+}
+
+/* With nothing imported there is nothing to clear, so the button only hints. */
+.clear:disabled {
+  color: rgb(120, 78, 78);
+  background-color: transparent;
+  border-color: rgb(70, 44, 44);
+  cursor: default;
+}
+
 .importStatus {
   font-size: calc(7px * var(--zoom));
   color: var(--font-color-muted);
