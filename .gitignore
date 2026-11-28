@@ -28,5 +28,6 @@ yarn-error.log*
 
 # Pycharm
 .idea
-
 /data
+# Python virtual environment
+/.venv
