@@ -6,6 +6,7 @@ import styles from "./App.module.css";
 import IconTable from "./IconTable";
 import useSettings from "../hooks/useSettings";
 import { COLLECTION_KEYS } from "../lib/settings";
+import { knownIds, readSaveFiles } from "../lib/saveImport";
 
 const MATCH_LETTER = /^[a-zA-Z]$/;
 
@@ -29,13 +30,26 @@ function Toggle({ label, checked, onChange }) {
   );
 }
 
+function describeImport(found) {
+  const parts = COLLECTION_KEYS.filter((key) => found[key].length).map(
+    (key) => `${found[key].length} ${key}`
+  );
+
+  return parts.length ? `Imported ${parts.join(", ")}` : "Found nothing in those files";
+}
+
 export default function App() {
   const [filter, setFilter] = useState("");
-  const { settings, setSelectMode, setSpoilers, toggleItem } = useSettings();
+  const [importStatus, setImportStatus] = useState("");
+  const { settings, setSelectMode, setSpoilers, toggleItem, addCollected } =
+    useSettings();
 
   const perks = useMemo(() => data.perks.map(mapFilter(filter)), [filter]);
   const spells = useMemo(() => data.spells.map(mapFilter(filter)), [filter]);
   const enemies = useMemo(() => data.enemies.map(mapFilter(filter)), [filter]);
+
+  // The ids of our own data, keyed the way a save file spells them.
+  const known = useMemo(() => knownIds(data), []);
 
   // One Set per collection, so every tile can be checked in constant time.
   const collected = useMemo(() => {
@@ -49,6 +63,30 @@ export default function App() {
   const togglePerk = useCallback((id) => toggleItem("perks", id), [toggleItem]);
   const toggleSpell = useCallback((id) => toggleItem("spells", id), [toggleItem]);
   const toggleEnemy = useCallback((id) => toggleItem("enemies", id), [toggleItem]);
+
+  // Read a save the player picked: the stats file and/or the marker files of the
+  // flags directory. Every id found is added to what is already marked.
+  const handleImport = useCallback(
+    async (event) => {
+      const files = Array.from(event.target.files || []);
+      // Reset the input so picking the same file again still fires a change.
+      event.target.value = "";
+      if (!files.length) {
+        return;
+      }
+
+      setImportStatus("Reading the save\u2026");
+      try {
+        const found = await readSaveFiles(files, known);
+        addCollected(found);
+        setImportStatus(describeImport(found));
+      } catch (error) {
+        console.warn("Could not read the save", error);
+        setImportStatus("Could not read that save file");
+      }
+    },
+    [known, addCollected]
+  );
 
   useEffect(() => {
     const handler = function (e) {
@@ -83,7 +121,19 @@ export default function App() {
             checked={settings.spoilers}
             onChange={setSpoilers}
           />
+          <label
+            className={styles.import}
+            title="Pick stats/_stats.salakieli from your save folder, or the files in save00/persistent/flags"
+          >
+            <input type="file" multiple onChange={handleImport} />
+            Import save
+          </label>
         </div>
+        {importStatus ? (
+          <div className={styles.importStatus} role="status">
+            {importStatus}
+          </div>
+        ) : null}
         <div className={styles.tables}>
           <IconTable
             name="Perks"

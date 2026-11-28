@@ -124,6 +124,32 @@
   line-height: 1;
 }
 
+/* The save import: a label that reads like a checkbox but opens a file picker. */
+.import {
+  color: var(--font-color-muted);
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* Kept out of sight but still reachable with the keyboard, unlike display: none. */
+.import input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.import:hover,
+.import:focus-within {
+  color: var(--active-yellow);
+}
+
+.importStatus {
+  font-size: calc(7px * var(--zoom));
+  color: var(--font-color-muted);
+  margin-top: 6px;
+}
+
 input {
   all: unset;
 

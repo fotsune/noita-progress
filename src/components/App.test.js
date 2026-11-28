@@ -119,6 +119,24 @@ test("spells and enemies are tracked separately from perks", () => {
   expect(screen.getByText("Perks - 0%")).toBeInTheDocument();
 });
 
+test("imports the unlocks of a save file into the progress", async () => {
+  const { container } = render(<App />);
+  const input = screen.getByLabelText("Import save");
+
+  fireEvent.change(input, {
+    target: {
+      files: [{ name: "action_bomb" }, { name: "enemy_sheep" }, { name: "sheep" }],
+    },
+  });
+
+  expect(await screen.findByText("Imported 1 spells, 1 enemies")).toBeInTheDocument();
+  expect(loadSettings().collected.spells).toEqual(["BOMB"]);
+  expect(loadSettings().collected.enemies).toEqual(["sheep"]);
+  expect(
+    container.querySelector(`${spellSelector}[data-collected="true"]`)
+  ).not.toBeNull();
+});
+
 test("the spoilers checkbox reveals every entry and is persisted", () => {
   const { container } = render(<App />);
   expect(container.querySelectorAll('[data-hidden="true"]').length).toBe(7);

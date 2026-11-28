@@ -24,6 +24,23 @@ Two checkboxes sit next to the search field:
 Collected entries are always visible and carry a small yellow dot; the header of every table counts how
 many of its entries are collected and shows the corresponding percentage.
 
+### Importing an existing save
+
+The **Import save** control next to the checkboxes reads what your own Noita save already unlocked and
+marks it as collected. It merges with what is marked already, so nothing gets lost on a second import.
+
+The file picker accepts several files at once, and two kinds are understood:
+
+* `save00/stats/_stats.salakieli` - the persistent stats. It holds one counter per thing that happened,
+  so it brings the spells that were cast at least once and the enemies that were killed at least once.
+  The file is encrypted with AES-128-CTR (key `SecretsOfTheAllS`, IV `ThreeEyesAreWatc`, both truncated
+  by the game to 16 bytes) and is decrypted in the browser with the Web Crypto API, so it needs
+  `https` or `localhost` to work. Nothing is uploaded anywhere.
+* the files of `save00/persistent/flags/` - empty marker files, one per unlocked spell (`action_*`),
+  picked perk (`perk_picked_*`) and beaten boss. Selecting all of them (`Ctrl+A` in the folder) is the
+  most complete import, and it is the only source of perks: unlike spells and enemies, the stats file
+  does not track them.
+
 ### How to set up a dev environment
 
 It's pretty simple! You have to make sure you have `python3` installed, and then install the requirements
