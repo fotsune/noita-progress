@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 
-import Icon, { formatHealth } from "./Icon";
+import Icon, { biomeLabel } from "./Icon";
 import IconTable from "./IconTable";
 
 const perk = {
@@ -52,10 +52,10 @@ test("marks the perk instead of leaving the page in select mode", () => {
   expect(open).not.toHaveBeenCalled();
 });
 
-test("formats enemy health, naming the biome whenever it differs", () => {
-  expect(formatHealth([{ where: null, health: "2.5" }])).toBe("2.5");
-  expect(formatHealth(enemy.health)).toBe("100 \u00b7 250 (The Vault)");
-  expect(formatHealth(undefined)).toBe("");
+test("names the biome of a health value, except for the default one", () => {
+  expect(biomeLabel(null)).toBeNull();
+  expect(biomeLabel("Normal")).toBeNull();
+  expect(biomeLabel("The Vault")).toBe("The Vault");
 });
 
 test("shows the health and the spawn locations of an enemy", () => {
@@ -64,11 +64,11 @@ test("shows the health and the spawn locations of an enemy", () => {
 
   const text = document.body.textContent;
   expect(text).toContain("Health");
-  expect(text).toContain("100 \u00b7 250 (The Vault)");
+  // Every value gets its own heart, and the biome is named only when it differs.
+  expect(text).toContain("100 / 250 (The Vault)");
+  expect(document.body.querySelectorAll("img.heart")).toHaveLength(2);
   expect(text).toContain("Spawns in");
   expect(text).toContain("Forest, The Tower");
-  // The health value is followed by the little heart icon.
-  expect(document.body.querySelector("img.heart")).not.toBeNull();
 });
 
 test("leaves health and locations out of the perk tooltip", () => {

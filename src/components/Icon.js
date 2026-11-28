@@ -8,13 +8,10 @@ function loadImage(path) {
   return require(`../${path}`);
 }
 
-// Enemy health comes as one entry per biome it differs in; "Normal" is the default one.
-export function formatHealth(health) {
-  return (health || [])
-    .map(({ where, health: value }) =>
-      where && where !== "Normal" ? `${value} (${where})` : value
-    )
-    .join(" \u00b7 ");
+// Enemy health comes as one entry per biome it differs in; "Normal" is the default one,
+// so it is not worth repeating next to the number.
+export function biomeLabel(where) {
+  return where && where !== "Normal" ? where : null;
 }
 
 export default function Icon({
@@ -50,7 +47,7 @@ export default function Icon({
   };
 
   const id = `${prefix}-${icon.id}`;
-  const health = formatHealth(icon.health);
+  const health = icon.health || [];
   const locations = icon.spawn_locations || [];
 
   return (
@@ -89,11 +86,17 @@ export default function Icon({
             {icon.description ? (
               <div className={styles.description}>{icon.description}</div>
             ) : null}
-            {health ? (
+            {health.length ? (
               <div className={styles.stat}>
                 <span className={styles.statLabel}>Health</span>
-                {health}
-                <img src={heart} alt="" className={styles.heart} />
+                {health.map(({ where, health: value }, index) => (
+                  <span key={index}>
+                    {index > 0 ? " / " : null}
+                    {value}
+                    <img src={heart} alt="" className={styles.heart} />
+                    {biomeLabel(where) ? ` (${biomeLabel(where)})` : null}
+                  </span>
+                ))}
               </div>
             ) : null}
             {locations.length ? (
