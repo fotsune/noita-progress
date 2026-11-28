@@ -1,6 +1,11 @@
 import { useCallback, useEffect, useState } from "react";
 
-import { loadSettings, saveSettings, toggleCollected } from "../lib/settings";
+import {
+  loadSettings,
+  mergeCollected,
+  saveSettings,
+  toggleCollected,
+} from "../lib/settings";
 
 // Keep the settings in React state and mirror every change into localStorage.
 export default function useSettings() {
@@ -23,5 +28,10 @@ export default function useSettings() {
     setSettings((current) => toggleCollected(current, category, id));
   }, []);
 
-  return { settings, setSelectMode, setSpoilers, toggleItem };
+  // Union the ids found in a save file with the ones already marked.
+  const addCollected = useCallback((found) => {
+    setSettings((current) => mergeCollected(current, found));
+  }, []);
+
+  return { settings, setSelectMode, setSpoilers, toggleItem, addCollected };
 }

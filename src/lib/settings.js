@@ -88,3 +88,15 @@ export function toggleCollected(settings, category, id) {
     collected: { ...settings.collected, [category]: [...ids] },
   };
 }
+
+// Add every imported id to its collection, keeping what the user already marked.
+export function mergeCollected(settings, found) {
+  const collected = { ...settings.collected };
+  COLLECTION_KEYS.forEach((key) => {
+    const ids = new Set(collected[key] || []);
+    (found[key] || []).forEach((id) => ids.add(id));
+    collected[key] = [...ids];
+  });
+
+  return { ...settings, collected };
+}
