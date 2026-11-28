@@ -1,6 +1,8 @@
 import {
   DEFAULT_SETTINGS,
   STORAGE_KEY,
+  clearProgress,
+  hasProgress,
   loadSettings,
   mergeSave,
   saveSettings,
@@ -153,4 +155,39 @@ test("forgets counters that are not numbers once they are read back", () => {
   );
 
   expect(loadSettings().counts).toEqual({ spells: { A: 2, D: 1 }, enemies: {} });
+});
+
+test("tells whether a save left anything behind", () => {
+  const withStats = { ...DEFAULT_SETTINGS, stats: { wins: 1 } };
+  const withPerk = {
+    ...DEFAULT_SETTINGS,
+    collected: { perks: ["A"], spells: [], enemies: [] },
+  };
+  const withCount = {
+    ...DEFAULT_SETTINGS,
+    counts: { spells: { A: 2 }, enemies: {} },
+  };
+
+  expect(hasProgress(DEFAULT_SETTINGS)).toBe(false);
+  expect(hasProgress(withStats)).toBe(true);
+  expect(hasProgress(withPerk)).toBe(true);
+  expect(hasProgress(withCount)).toBe(true);
+});
+
+test("clears the progress of a save and keeps the two toggles", () => {
+  const settings = {
+    selectMode: true,
+    spoilers: true,
+    collected: { perks: ["A"], spells: ["B"], enemies: ["C"] },
+    counts: { spells: { B: 3 }, enemies: { C: 2 } },
+    stats: { wins: 1 },
+  };
+
+  expect(clearProgress(settings)).toEqual({
+    selectMode: true,
+    spoilers: true,
+    collected: { perks: [], spells: [], enemies: [] },
+    counts: { spells: {}, enemies: {} },
+    stats: null,
+  });
 });

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 
 import {
+  clearProgress as clearedSettings,
   loadSettings,
   mergeSave,
   saveSettings,
@@ -33,9 +34,9 @@ export default function useSettings() {
     setSettings((current) => mergeSave(current, found));
   }, []);
 
-  // Forget the totals of the last imported save.
-  const clearStats = useCallback(() => {
-    setSettings((current) => ({ ...current, stats: null }));
+  // Forget what a save file brought: the totals, the counters and every unlock.
+  const clearProgress = useCallback(() => {
+    setSettings((current) => clearedSettings(current));
   }, []);
 
   return {
@@ -44,6 +45,6 @@ export default function useSettings() {
     setSpoilers,
     toggleItem,
     addSave,
-    clearStats,
+    clearProgress,
   };
 }

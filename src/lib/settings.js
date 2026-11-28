@@ -188,3 +188,25 @@ export function mergeSave(settings, found) {
     stats: found.totals || settings.stats,
   };
 }
+
+// Whether a save file left anything behind: totals, counters or unlocked entries.
+export function hasProgress(settings) {
+  const unlocked = COLLECTION_KEYS.some(
+    (key) => (settings.collected[key] || []).length > 0
+  );
+  const counted = COUNTER_KEYS.some(
+    (key) => Object.keys(settings.counts[key] || {}).length > 0
+  );
+
+  return Boolean(settings.stats) || unlocked || counted;
+}
+
+// Drop everything a save file brought, keeping only the two display toggles.
+export function clearProgress(settings) {
+  return {
+    ...settings,
+    collected: emptyCollections(),
+    counts: emptyCounters(),
+    stats: null,
+  };
+}

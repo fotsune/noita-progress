@@ -6,7 +6,7 @@ import styles from "./App.module.css";
 import IconTable from "./IconTable";
 import SaveStats from "./SaveStats";
 import useSettings from "../hooks/useSettings";
-import { COLLECTION_KEYS } from "../lib/settings";
+import { COLLECTION_KEYS, hasProgress } from "../lib/settings";
 import { knownIds, readSaveFiles } from "../lib/saveImport";
 
 const MATCH_LETTER = /^[a-zA-Z]$/;
@@ -42,8 +42,14 @@ function describeImport(found) {
 export default function App() {
   const [filter, setFilter] = useState("");
   const [importStatus, setImportStatus] = useState("");
-  const { settings, setSelectMode, setSpoilers, toggleItem, addSave, clearStats } =
-    useSettings();
+  const {
+    settings,
+    setSelectMode,
+    setSpoilers,
+    toggleItem,
+    addSave,
+    clearProgress,
+  } = useSettings();
 
   const perks = useMemo(() => data.perks.map(mapFilter(filter)), [filter]);
   const spells = useMemo(() => data.spells.map(mapFilter(filter)), [filter]);
@@ -102,10 +108,12 @@ export default function App() {
     return () => document.removeEventListener("keydown", handler);
   }, []);
 
-  // Forget the totals, but only once the browser's own confirm agrees.
-  const handleClearStats = () => {
-    if (window.confirm("Clear the totals of the imported save?")) {
-      clearStats();
+  // Forget what a save file brought, but only once the browser's own confirm agrees.
+  const handleClear = () => {
+    const question =
+      "Clear the totals of the imported save and every unlocked perk, spell and enemy?";
+    if (window.confirm(question)) {
+      clearProgress();
     }
   };
 
@@ -140,9 +148,9 @@ export default function App() {
           <button
             type="button"
             className={styles.clear}
-            onClick={handleClearStats}
-            disabled={!settings.stats}
-            title="Forget the totals of the imported save"
+            onClick={handleClear}
+            disabled={!hasProgress(settings)}
+            title="Forget the totals and the unlocked perks, spells and enemies"
           >
             Clear stats
           </button>
