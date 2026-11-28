@@ -26,7 +26,7 @@ export default function Icon({
       return;
     }
 
-    // In select mode a click marks the perk instead of leaving for the wiki.
+    // In select mode a click marks the entry instead of leaving for the wiki.
     if (selectMode && onToggle) {
       onToggle(icon.id);
       return;

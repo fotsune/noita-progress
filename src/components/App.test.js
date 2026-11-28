@@ -5,23 +5,29 @@ import { STORAGE_KEY, loadSettings } from "../lib/settings";
 
 // A tiny dataset: rendering the real icons.json in jsdom is far too slow for a test.
 jest.mock("../icons.json", () => {
-  const perk = (id, name) => ({
+  const entry = (id, name, withBackground) => ({
     id,
     name,
     description: `${name} description`,
     image_path: "img/longleg.png",
-    background_path: null,
-    wiki_url: `https://noita.wiki.gg/wiki/${name.replace(" ", "_")}`,
+    background_path: withBackground ? "img/longleg.png" : null,
+    wiki_url: `https://noita.wiki.gg/wiki/${name.replace(/ /g, "_")}`,
   });
 
   return {
-    perks: [perk("CRITICAL_HIT", "Critical Hit +"), perk("EXTRA_HP", "Extra HP"), perk("SLOW_METABOLISM", "Slow Metabolism")],
-    spells: [],
-    enemies: [],
+    perks: [
+      entry("CRITICAL_HIT", "Critical Hit +"),
+      entry("EXTRA_HP", "Extra HP"),
+      entry("SLOW_METABOLISM", "Slow Metabolism"),
+    ],
+    spells: [entry("BOMB", "Bomb", true), entry("LIGHT_BULLET", "Spark Bolt", true)],
+    enemies: [entry("sheep", "Lammas"), entry("zombie", "Zombie")],
   };
 });
 
 const perkSelector = "#Perks-CRITICAL_HIT";
+const spellSelector = "#Spells-BOMB";
+const enemySelector = "#Enemies-sheep";
 
 beforeEach(() => {
   window.localStorage.clear();
@@ -31,12 +37,14 @@ afterEach(() => {
   jest.restoreAllMocks();
 });
 
-test("both checkboxes start off and uncollected perks are hidden", () => {
+test("both checkboxes start off and uncollected entries are hidden", () => {
   const { container } = render(<App />);
 
   expect(screen.getByLabelText("Select")).not.toBeChecked();
   expect(screen.getByLabelText("Spoilers")).not.toBeChecked();
-  expect(container.querySelector(`${perkSelector}[data-hidden="true"]`)).not.toBeNull();
+  [perkSelector, spellSelector, enemySelector].forEach((selector) => {
+    expect(container.querySelector(`${selector}[data-hidden="true"]`)).not.toBeNull();
+  });
 });
 
 test("a click opens the wiki page while select mode is off", () => {
@@ -48,7 +56,7 @@ test("a click opens the wiki page while select mode is off", () => {
   expect(open).toHaveBeenCalledTimes(1);
   expect(open.mock.calls[0][0]).toContain("Critical_Hit");
   expect(open.mock.calls[0][1]).toBe("_blank");
-  expect(loadSettings().collectedPerks).toEqual([]);
+  expect(loadSettings().collected.perks).toEqual([]);
 });
 
 test("select mode marks the perk and keeps it across reloads", () => {
@@ -61,7 +69,7 @@ test("select mode marks the perk and keeps it across reloads", () => {
   expect(open).not.toHaveBeenCalled();
   const stored = JSON.parse(window.localStorage.getItem(STORAGE_KEY));
   expect(stored.selectMode).toBe(true);
-  expect(stored.collectedPerks).toEqual(["CRITICAL_HIT"]);
+  expect(stored.collected.perks).toEqual(["CRITICAL_HIT"]);
   expect(
     first.container.querySelector(`${perkSelector}[data-collected="true"]`)
   ).not.toBeNull();
@@ -80,9 +88,40 @@ test("select mode marks the perk and keeps it across reloads", () => {
   ).toBeNull();
 });
 
-test("the spoilers checkbox reveals every perk and is persisted", () => {
+test("spells and enemies are tracked separately from perks", () => {
   const { container } = render(<App />);
-  expect(container.querySelectorAll('[data-hidden="true"]').length).toBe(3);
+
+  fireEvent.click(screen.getByLabelText("Select"));
+  fireEvent.click(container.querySelector(spellSelector));
+  fireEvent.click(container.querySelector(enemySelector));
+  fireEvent.click(container.querySelector(enemySelector));
+  fireEvent.click(container.querySelector(enemySelector));
+
+  expect(loadSettings().collected).toEqual({
+    perks: [],
+    spells: ["BOMB"],
+    enemies: ["sheep"],
+  });
+  expect(
+    container.querySelector(`${spellSelector}[data-collected="true"]`)
+  ).not.toBeNull();
+  expect(
+    container.querySelector(`${enemySelector}[data-collected="true"]`)
+  ).not.toBeNull();
+  // Untouched entries of the same collections stay uncollected.
+  expect(
+    container.querySelector("#Spells-LIGHT_BULLET[data-collected]")
+  ).toBeNull();
+
+  // The headers count each collection on its own.
+  expect(screen.getByText("Spells - 50%")).toBeInTheDocument();
+  expect(screen.getByText("Enemies - 50%")).toBeInTheDocument();
+  expect(screen.getByText("Perks - 0%")).toBeInTheDocument();
+});
+
+test("the spoilers checkbox reveals every entry and is persisted", () => {
+  const { container } = render(<App />);
+  expect(container.querySelectorAll('[data-hidden="true"]').length).toBe(7);
 
   fireEvent.click(screen.getByLabelText("Spoilers"));
 

@@ -7,20 +7,22 @@ corresponding wiki page - so it can act as a quick cheatsheet for finding a wiki
 
 ### Progress tracking
 
-Every perk can be marked as collected, and the whole state lives in the browser - there is no backend.
-All of it is stored under a single `localStorage` key, `noita-progress:settings`, holding the collected
-perk ids and the state of the checkboxes below.
+Every perk, spell and enemy can be marked as collected, and the whole state lives in the browser - there
+is no backend. All of it is stored under a single `localStorage` key, `noita-progress:settings`, holding
+three independent lists of collected ids (`perks`, `spells`, `enemies`) and the state of the checkboxes
+below. Progress saved by older versions of the site is migrated automatically.
 
 Two checkboxes sit next to the search field:
 
-* **Select** (off by default) - when it is on, clicking a perk marks it as collected instead of opening
-  its wiki page. The same click marks it again as not collected.
-* **Spoilers** (off by default) - when it is off, perks that are not collected yet are drawn as plain dark
-  tiles; hovering one reveals it until the pointer leaves. When it is on, every perk is visible, which is
-  the classic view of the site.
+* **Select** (off by default) - when it is on, clicking an icon marks it as collected instead of opening
+  its wiki page. The same click marks it again as not collected. Each table keeps its own list, so a
+  spell never counts as a perk.
+* **Spoilers** (off by default) - when it is off, entries that are not collected yet are drawn as plain
+  dark tiles; hovering one reveals it until the pointer leaves. When it is on, everything is visible,
+  which is the classic view of the site.
 
-Collected perks are always visible and carry a small yellow dot; the `Perks` header counts how many of
-them are collected and shows the corresponding percentage.
+Collected entries are always visible and carry a small yellow dot; the header of every table counts how
+many of its entries are collected and shows the corresponding percentage.
 
 ### How to set up a dev environment
 

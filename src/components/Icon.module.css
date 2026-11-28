@@ -20,7 +20,7 @@
   transform: scale(120%);
 }
 
-/* Perks that are not collected yet are just a dark tile until the pointer reveals them. */
+/* Entries that are not collected yet are just a dark tile until the pointer reveals them. */
 .container[data-hidden="true"] .icon,
 .container[data-hidden="true"] .background {
   visibility: hidden;
@@ -31,7 +31,7 @@
   visibility: visible;
 }
 
-/* A small yellow dot marks a collected perk. */
+/* A small yellow dot marks a collected entry. */
 .container[data-collected="true"]::after {
   content: "";
   position: absolute;

@@ -1,10 +1,11 @@
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo, useEffect, useCallback } from "react";
 import data from "../icons.json";
 
 import Hamis from "../img/longleg.png";
 import styles from "./App.module.css";
 import IconTable from "./IconTable";
 import useSettings from "../hooks/useSettings";
+import { COLLECTION_KEYS } from "../lib/settings";
 
 const MATCH_LETTER = /^[a-zA-Z]$/;
 
@@ -30,17 +31,24 @@ function Toggle({ label, checked, onChange }) {
 
 export default function App() {
   const [filter, setFilter] = useState("");
-  const { settings, setSelectMode, setSpoilers, togglePerk } = useSettings();
+  const { settings, setSelectMode, setSpoilers, toggleItem } = useSettings();
 
   const perks = useMemo(() => data.perks.map(mapFilter(filter)), [filter]);
   const spells = useMemo(() => data.spells.map(mapFilter(filter)), [filter]);
   const enemies = useMemo(() => data.enemies.map(mapFilter(filter)), [filter]);
 
-  // A Set of collected perk ids, so every tile can be checked in constant time.
-  const collectedPerks = useMemo(
-    () => new Set(settings.collectedPerks),
-    [settings.collectedPerks]
-  );
+  // One Set per collection, so every tile can be checked in constant time.
+  const collected = useMemo(() => {
+    const sets = {};
+    COLLECTION_KEYS.forEach((key) => {
+      sets[key] = new Set(settings.collected[key]);
+    });
+    return sets;
+  }, [settings.collected]);
+
+  const togglePerk = useCallback((id) => toggleItem("perks", id), [toggleItem]);
+  const toggleSpell = useCallback((id) => toggleItem("spells", id), [toggleItem]);
+  const toggleEnemy = useCallback((id) => toggleItem("enemies", id), [toggleItem]);
 
   useEffect(() => {
     const handler = function (e) {
@@ -81,13 +89,29 @@ export default function App() {
             name="Perks"
             icons={perks}
             columns={9}
-            collected={collectedPerks}
+            collected={collected.perks}
             selectMode={settings.selectMode}
             spoilers={settings.spoilers}
             onToggle={togglePerk}
           />
-          <IconTable name="Spells" icons={spells} columns={12} />
-          <IconTable name="Enemies" icons={enemies} columns={9} />
+          <IconTable
+            name="Spells"
+            icons={spells}
+            columns={12}
+            collected={collected.spells}
+            selectMode={settings.selectMode}
+            spoilers={settings.spoilers}
+            onToggle={toggleSpell}
+          />
+          <IconTable
+            name="Enemies"
+            icons={enemies}
+            columns={9}
+            collected={collected.enemies}
+            selectMode={settings.selectMode}
+            spoilers={settings.spoilers}
+            onToggle={toggleEnemy}
+          />
         </div>
       </div>
       <img src={Hamis} alt="Hämis" className={styles.hamis} />

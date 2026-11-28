@@ -42,7 +42,7 @@ export default function IconTable({
             disabled={icon.disabled}
             collected={collected ? collected.has(icon.id) : undefined}
             selectMode={selectMode}
-            // Uncollected perks stay hidden until the user asks for spoilers or hovers them.
+            // Uncollected entries stay hidden until the user asks for spoilers or hovers them.
             hidden={Boolean(collected) && !collected.has(icon.id) && !spoilers}
             onToggle={onToggle}
           />
