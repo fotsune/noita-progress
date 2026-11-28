@@ -36,6 +36,16 @@ The red **Clear stats** button on the right forgets everything a save brought - 
 It's pretty simple! You have to make sure you have `python3` installed, and then install the requirements
 with `pip3 install -r requirements.txt`.
 
+### How to publish the site
+
+The site is built by GitHub Actions and served from GitHub Pages: every push to `master` runs `.github/workflows/pages.yml`, which installs the dependencies, runs the tests and the build, and publishes `build/`.
+
+One-time setup in the repository: **Settings -> Pages -> Source: GitHub Actions**. Nothing else - there is no `gh-pages` branch to keep in sync, and the workflow makes one itself if you ever switch the source back to a branch.
+
+`homepage` in `package.json` says where the site lives, and the build writes every asset URL from it: in a fork, change `https://fotsune.github.io/noita-progress` to your own `<user>.github.io/<repo>` first, or the page will load its scripts from someone else's site.
+
+The local `npm run deploy` script is the older way: `npm i -D gh-pages`, then `npm run deploy` builds and force-pushes `build/` into a `gh-pages` branch by hand. It needs working git credentials.
+
 ### How to update Wiki links
 
 All the links are generated based on translations scraped from the game files - `common.csv`.
