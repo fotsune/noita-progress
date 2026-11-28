@@ -112,6 +112,7 @@ export default function App() {
             value={filter}
             onInput={(e) => setFilter(e.target.value.toLowerCase())}
           />
+          {settings.stats ? <SaveStats stats={settings.stats} /> : null}
           <Toggle
             label="Select"
             checked={settings.selectMode}
@@ -129,7 +130,6 @@ export default function App() {
             <input type="file" multiple onChange={handleImport} />
             Import save
           </label>
-          {settings.stats ? <SaveStats stats={settings.stats} /> : null}
         </div>
         {importStatus ? (
           <div className={styles.importStatus} role="status">

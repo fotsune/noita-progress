@@ -142,7 +142,7 @@ test("imports the unlocks of a save file into the progress", async () => {
   ).not.toBeNull();
 });
 
-test("shows the totals of the last imported save next to the import button", () => {
+test("shows the totals of the last imported save next to the search field", () => {
   window.localStorage.setItem(
     STORAGE_KEY,
     JSON.stringify({
@@ -168,11 +168,11 @@ test("shows the totals of the last imported save next to the import button", () 
   expect(panel.textContent).toContain("41:55:40");
   expect(panel.textContent).toContain("192115");
   expect(panel.textContent).toContain("7721");
-  // The panel sits next to the import control, in the same row of the page.
-  const importLabel = screen.getByText("Import save").closest("label");
-  expect(panel.parentElement).toBe(importLabel.parentElement);
+  // The panel sits to the right of the search field, in the same row of the page.
+  const search = screen.getByPlaceholderText("Search");
+  expect(panel.parentElement).toBe(search.parentElement);
   expect(
-    importLabel.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
+    search.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
   ).toBeTruthy();
 });
 
