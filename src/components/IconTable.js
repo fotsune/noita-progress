@@ -11,6 +11,8 @@ export default function IconTable({
   collected,
   selectMode = false,
   spoilers = true,
+  counts,
+  countLabel,
   onToggle,
 }) {
   // To replicate the in-game behavior - 100.5% 186/185
@@ -44,6 +46,9 @@ export default function IconTable({
             selectMode={selectMode}
             // Uncollected entries stay hidden until the user asks for spoilers or hovers them.
             hidden={Boolean(collected) && !collected.has(icon.id) && !spoilers}
+            // How often the imported save counted this entry, if it did.
+            usage={counts ? counts[icon.id] : undefined}
+            usageLabel={countLabel}
             onToggle={onToggle}
           />
         ))}
@@ -59,5 +64,7 @@ IconTable.propTypes = {
   collected: PropTypes.object,
   selectMode: PropTypes.bool,
   spoilers: PropTypes.bool,
+  counts: PropTypes.object,
+  countLabel: PropTypes.string,
   onToggle: PropTypes.func,
 };

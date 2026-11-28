@@ -1,0 +1,25 @@
+/* The totals of the imported save, to the right of the import control. */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  max-width: calc(90px * var(--zoom));
+  font-size: calc(5px * var(--zoom));
+  line-height: 1.2;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.label {
+  color: var(--font-color-muted);
+}
+
+.value {
+  color: var(--font-color);
+}

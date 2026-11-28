@@ -2,6 +2,7 @@ import {
   DEFAULT_SETTINGS,
   STORAGE_KEY,
   loadSettings,
+  mergeSave,
   saveSettings,
   toggleCollected,
 } from "./settings";
@@ -24,6 +25,20 @@ test("round-trips the settings through localStorage", () => {
     selectMode: true,
     spoilers: true,
     collected: { perks: ["A"], spells: ["B"], enemies: ["C"] },
+    counts: { spells: { B: 3 }, enemies: {} },
+    stats: {
+      wins: 1,
+      deaths: 195,
+      streak: 0,
+      playtime: "41:55:40",
+      hp: 22553,
+      gold: 192115,
+      kills: 7721,
+      items: 1223,
+      places: 284,
+      heartContainers: 0,
+      best: { playtime: "2:43:45", hp: 545, gold: 164126, kills: 4871, streak: 1 },
+    },
   };
   saveSettings(settings);
 
@@ -45,6 +60,8 @@ test("ignores unknown and malformed stored values", () => {
     selectMode: true,
     spoilers: false,
     collected: { perks: ["A"], spells: [], enemies: [] },
+    counts: { spells: {}, enemies: {} },
+    stats: null,
   });
 });
 
@@ -84,4 +101,56 @@ test("toggles an entry of one collection", () => {
 
 test("ignores an unknown collection", () => {
   expect(toggleCollected(DEFAULT_SETTINGS, "junk", "A")).toBe(DEFAULT_SETTINGS);
+});
+
+const totals = {
+  wins: 1,
+  deaths: 195,
+  streak: 0,
+  playtime: "41:55:40",
+  hp: 22553,
+  gold: 192115,
+  kills: 7721,
+  items: 1223,
+  places: 284,
+  heartContainers: 0,
+  best: { playtime: "2:43:45", hp: 545, gold: 164126, kills: 4871, streak: 1 },
+};
+
+test("merges what a save brought and keeps the bigger counter", () => {
+  const first = mergeSave(DEFAULT_SETTINGS, {
+    perks: ["A"],
+    spells: ["B"],
+    enemies: ["zombie"],
+    counts: { spells: { B: 3 }, enemies: { zombie: 7 } },
+    totals,
+  });
+
+  expect(first.collected).toEqual({ perks: ["A"], spells: ["B"], enemies: ["zombie"] });
+  expect(first.counts).toEqual({ spells: { B: 3 }, enemies: { zombie: 7 } });
+  expect(first.stats).toEqual(totals);
+
+  // A second, older import must not undo the numbers of the newer one.
+  const second = mergeSave(first, {
+    perks: [],
+    spells: ["C"],
+    enemies: [],
+    counts: { spells: { B: 1, C: 2 }, enemies: {} },
+    totals: null,
+  });
+
+  expect(second.collected.spells).toEqual(["B", "C"]);
+  expect(second.counts.spells).toEqual({ B: 3, C: 2 });
+  expect(second.counts.enemies).toEqual({ zombie: 7 });
+  // A save without a stats file leaves the totals of the last one alone.
+  expect(second.stats).toEqual(totals);
+});
+
+test("forgets counters that are not numbers once they are read back", () => {
+  window.localStorage.setItem(
+    STORAGE_KEY,
+    JSON.stringify({ counts: { spells: { A: 2, B: "3", C: -1, D: 1.4 } } })
+  );
+
+  expect(loadSettings().counts).toEqual({ spells: { A: 2, D: 1 }, enemies: {} });
 });

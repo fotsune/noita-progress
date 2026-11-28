@@ -137,6 +137,46 @@ test("imports the unlocks of a save file into the progress", async () => {
   ).not.toBeNull();
 });
 
+test("shows the totals of the last imported save next to the import button", () => {
+  window.localStorage.setItem(
+    STORAGE_KEY,
+    JSON.stringify({
+      stats: {
+        wins: 1,
+        deaths: 195,
+        streak: 0,
+        playtime: "41:55:40",
+        hp: 22553,
+        gold: 192115,
+        kills: 7721,
+        items: 1223,
+        places: 284,
+        heartContainers: 3,
+        best: { playtime: "2:43:45", hp: 545, gold: 164126, kills: 4871, streak: 1 },
+      },
+    })
+  );
+
+  render(<App />);
+
+  const panel = screen.getByRole("group", { name: "Save statistics" });
+  expect(panel.textContent).toContain("41:55:40");
+  expect(panel.textContent).toContain("192115");
+  expect(panel.textContent).toContain("7721");
+  // The panel sits next to the import control, in the same row of the page.
+  const importLabel = screen.getByText("Import save").closest("label");
+  expect(panel.parentElement).toBe(importLabel.parentElement);
+  expect(
+    importLabel.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
+  ).toBeTruthy();
+});
+
+test("shows no totals until a save is imported", () => {
+  render(<App />);
+
+  expect(screen.queryByRole("group", { name: "Save statistics" })).toBeNull();
+});
+
 test("the spoilers checkbox reveals every entry and is persisted", () => {
   const { container } = render(<App />);
   expect(container.querySelectorAll('[data-hidden="true"]').length).toBe(7);

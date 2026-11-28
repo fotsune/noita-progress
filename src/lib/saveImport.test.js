@@ -1,4 +1,25 @@
-import { classifyFlag, knownIds, parseStats, readSaveFiles } from "./saveImport";
+import {
+  classifyFlag,
+  knownIds,
+  parseStats,
+  readSaveFiles,
+  readTotals,
+} from "./saveImport";
+
+// The totals of a save without any, which is what the tiny files here have.
+const noTotals = {
+  wins: 0,
+  deaths: 0,
+  streak: 0,
+  playtime: "",
+  hp: 0,
+  gold: 0,
+  kills: 0,
+  items: 0,
+  places: 0,
+  heartContainers: 0,
+  best: { playtime: "", hp: 0, gold: 0, kills: 0, streak: 0 },
+};
 
 // A tiny stats file, encrypted the way the game does it: AES-128-CTR with the
 // key and IV from the wiki. Generated once, so a wrong key fails loudly here.
@@ -29,7 +50,12 @@ function flagFile(name) {
 test("decrypts the stats file and keeps the counters that are not zero", async () => {
   const found = await readSaveFiles([statsFile()], known);
 
-  expect(found).toEqual({ perks: [], spells: ["BOMB"], enemies: ["zombie"] });
+  expect(found.collected).toBeUndefined();
+  expect(found.spells).toEqual(["BOMB"]);
+  expect(found.enemies).toEqual(["zombie"]);
+  // The counters become the site ids, and the totals come along with them.
+  expect(found.counts).toEqual({ spells: { BOMB: 3 }, enemies: { zombie: 7 } });
+  expect(found.totals).toEqual(noTotals);
 });
 
 test("reads unlocked spells and picked perks out of the flag files", async () => {
@@ -38,7 +64,13 @@ test("reads unlocked spells and picked perks out of the flag files", async () =>
     known
   );
 
-  expect(found).toEqual({ perks: ["ATTACK_FOOT"], spells: ["ALPHA"], enemies: [] });
+  expect(found).toEqual({
+    perks: ["ATTACK_FOOT"],
+    spells: ["ALPHA"],
+    enemies: [],
+    counts: { spells: {}, enemies: {} },
+    totals: null,
+  });
 });
 
 test("ignores files and ids the site does not know", async () => {
@@ -47,7 +79,13 @@ test("ignores files and ids the site does not know", async () => {
     known
   );
 
-  expect(found).toEqual({ perks: [], spells: [], enemies: [] });
+  expect(found).toEqual({
+    perks: [],
+    spells: [],
+    enemies: [],
+    counts: { spells: {}, enemies: {} },
+    totals: null,
+  });
 });
 
 test("ignores a .salakieli file that is not the stats file", async () => {
@@ -56,11 +94,9 @@ test("ignores a .salakieli file that is not the stats file", async () => {
     arrayBuffer: async () => Uint8Array.from([1, 2, 3, 4, 5, 6, 7, 8]).buffer,
   };
 
-  expect(await readSaveFiles([other], known)).toEqual({
-    perks: [],
-    spells: [],
-    enemies: [],
-  });
+  const found = await readSaveFiles([other], known);
+  expect(found.spells).toEqual([]);
+  expect(found.totals).toBeNull();
 });
 
 test("parses the counters of the stats xml", () => {
@@ -68,9 +104,45 @@ test("parses the counters of the stats xml", () => {
     '<E key="action_bomb" value="3" >',
     '<E key="action_alpha" value="0" >',
     '<E key="zombie" value="7" >',
+    '<E key="progress_ending0" value="1" >',
   ].join("\n");
 
-  expect(parseStats(xml)).toEqual({ spells: ["bomb"], enemies: ["zombie"] });
+  const parsed = parseStats(xml);
+  expect(parsed.spells).toEqual([{ key: "bomb", count: 3 }]);
+  expect(parsed.enemies).toEqual([{ key: "zombie", count: 7 }]);
+  // An ending is a win, not an enemy that was killed.
+  expect(parsed.totals.wins).toBe(1);
+});
+
+test("reads the totals and the best run of the stats xml", () => {
+  const xml = [
+    '<GameStats STATS_VERSION="4" >',
+    '<global dead="0" death_count="195" enemies_killed="7721" gold="192115"',
+    ' hp="22553" items="1223" places_visited="284" playtime="150940"',
+    ' playtime_str="41:55:40" streaks="0" heart_containers="3" >',
+    '</global>',
+    '<highest death_count="0" enemies_killed="4871" gold="164126" hp="545"',
+    ' playtime_str="2:43:45" streaks="1" >',
+    '</highest>',
+    '<E key="progress_ending0" value="1" >',
+    '<E key="progress_ending1" value="2" >',
+  ].join("\n");
+
+  const totals = readTotals(xml);
+  expect(totals.deaths).toBe(195);
+  expect(totals.kills).toBe(7721);
+  expect(totals.gold).toBe(192115);
+  expect(totals.hp).toBe(22553);
+  expect(totals.items).toBe(1223);
+  expect(totals.places).toBe(284);
+  expect(totals.playtime).toBe("41:55:40");
+  expect(totals.best).toEqual({
+    playtime: "2:43:45",
+    hp: 545,
+    gold: 164126,
+    kills: 4871,
+    streak: 1,
+  });
 });
 
 test("classifies a marker file by its name", () => {

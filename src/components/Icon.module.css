@@ -99,6 +99,15 @@
   content: ": ";
 }
 
+/* The icon of one number of a spell, the way the game draws it. */
+.statIcon {
+  width: 1em;
+  height: 1em;
+  margin-right: 5px;
+  vertical-align: -0.15em;
+  image-rendering: pixelated;
+}
+
 /* A small pixel heart from the wiki, right after the health value. */
 .heart {
   width: 1em;

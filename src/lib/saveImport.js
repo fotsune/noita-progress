@@ -5,6 +5,8 @@
 //     thing that happened: a spell was cast, an enemy was killed.
 //   * save00/persistent/flags/* - empty marker files, one per unlocked spell
 //     (action_*), picked perk (perk_picked_*) and beaten boss.
+// The stats file also carries the totals of every run - deaths, playtime,
+// gold, kills - which is what the header of the page shows.
 // The key and the IV are longer strings in the game binary, which truncates them
 // to 16 bytes; the wiki lists them for the stats file.
 
@@ -50,24 +52,81 @@ async function readStats(buffer) {
   }
 }
 
-// "<E key="action_bomb" value="84">": a counter only exists once the spell was cast.
+// The attributes of one element of the stats file, e.g. everything <global> says.
+function attributes(xml, name) {
+  const element = new RegExp(`<${name}\\s([^>]*)>`).exec(xml);
+  const found = {};
+  if (!element) {
+    return found;
+  }
+
+  const pair = /([\w.-]+)="([^"]*)"/g;
+  let match = pair.exec(element[1]);
+  while (match) {
+    found[match[1]] = match[2];
+    match = pair.exec(element[1]);
+  }
+
+  return found;
+}
+
+function number(value) {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed : 0;
+}
+
+// An ending counts as a win: the game keeps one flag per ending it was seen.
+const ENDING = /^progress_ending/;
+
+// "<E key="action_bomb" value="84">": a counter only exists once it was counted.
 export function parseStats(xml) {
-  const counters = { spells: [], enemies: [] };
+  const counters = { spells: [], enemies: [], totals: readTotals(xml) };
   const entry = /<E key="([^"]*)" value="(\d+)"/g;
 
   let match = entry.exec(xml);
   while (match) {
-    if (Number(match[2]) > 0) {
-      if (match[1].startsWith(SPELL_PREFIX)) {
-        counters.spells.push(match[1].slice(SPELL_PREFIX.length));
+    const count = Number(match[2]);
+    const key = match[1];
+    if (count > 0) {
+      if (key.startsWith(SPELL_PREFIX)) {
+        counters.spells.push({ key: key.slice(SPELL_PREFIX.length), count });
+      } else if (ENDING.test(key)) {
+        counters.totals.wins += 1;
       } else {
-        counters.enemies.push(match[1]);
+        counters.enemies.push({ key, count });
       }
     }
     match = entry.exec(xml);
   }
 
   return counters;
+}
+
+// What the head of the stats file says about the player: the totals of every run
+// and the record of the best one.
+export function readTotals(xml) {
+  const all = attributes(xml, "global");
+  const best = attributes(xml, "highest");
+
+  return {
+    wins: 0,
+    deaths: number(all.death_count),
+    streak: number(all.streaks),
+    playtime: all.playtime_str || "",
+    hp: number(all.hp),
+    gold: number(all.gold),
+    kills: number(all.enemies_killed),
+    items: number(all.items),
+    places: number(all.places_visited),
+    heartContainers: number(all.heart_containers),
+    best: {
+      playtime: best.playtime_str || "",
+      hp: number(best.hp),
+      gold: number(best.gold),
+      kills: number(best.enemies_killed),
+      streak: number(best.streaks),
+    },
+  };
 }
 
 // A marker file is named after what it unlocked, which is our own id in lower case.
@@ -88,11 +147,19 @@ function baseName(path) {
 // Turn the names and counters of a save into the ids this site knows about.
 export async function readSaveFiles(files, known) {
   const found = { perks: new Set(), spells: new Set(), enemies: new Set() };
+  const counts = { spells: {}, enemies: {} };
+  let totals = null;
 
-  const add = (category, key) => {
+  const add = (category, key, count) => {
     const id = known[category].get(key.toLowerCase());
-    if (id) {
-      found[category].add(id);
+    if (!id) {
+      return;
+    }
+
+    found[category].add(id);
+    if (count && category in counts) {
+      // Two files can count the same thing; the higher number is the newer one.
+      counts[category][id] = Math.max(counts[category][id] || 0, count);
     }
   };
 
@@ -104,8 +171,9 @@ export async function readSaveFiles(files, known) {
 
     if (stats) {
       const counters = parseStats(stats);
-      counters.spells.forEach((key) => add("spells", key));
-      counters.enemies.forEach((key) => add("enemies", key));
+      counters.spells.forEach(({ key, count }) => add("spells", key, count));
+      counters.enemies.forEach(({ key, count }) => add("enemies", key, count));
+      totals = counters.totals;
     } else {
       const { category, key } = classifyFlag(name);
       add(category, key);
@@ -116,6 +184,8 @@ export async function readSaveFiles(files, known) {
     perks: [...found.perks],
     spells: [...found.spells],
     enemies: [...found.enemies],
+    counts,
+    totals,
   };
 }
 

@@ -4,6 +4,7 @@ import data from "../icons.json";
 import Hamis from "../img/longleg.png";
 import styles from "./App.module.css";
 import IconTable from "./IconTable";
+import SaveStats from "./SaveStats";
 import useSettings from "../hooks/useSettings";
 import { COLLECTION_KEYS } from "../lib/settings";
 import { knownIds, readSaveFiles } from "../lib/saveImport";
@@ -41,7 +42,7 @@ function describeImport(found) {
 export default function App() {
   const [filter, setFilter] = useState("");
   const [importStatus, setImportStatus] = useState("");
-  const { settings, setSelectMode, setSpoilers, toggleItem, addCollected } =
+  const { settings, setSelectMode, setSpoilers, toggleItem, addSave } =
     useSettings();
 
   const perks = useMemo(() => data.perks.map(mapFilter(filter)), [filter]);
@@ -78,14 +79,14 @@ export default function App() {
       setImportStatus("Reading the save\u2026");
       try {
         const found = await readSaveFiles(files, known);
-        addCollected(found);
+        addSave(found);
         setImportStatus(describeImport(found));
       } catch (error) {
         console.warn("Could not read the save", error);
         setImportStatus("Could not read that save file");
       }
     },
-    [known, addCollected]
+    [known, addSave]
   );
 
   useEffect(() => {
@@ -123,11 +124,12 @@ export default function App() {
           />
           <label
             className={styles.import}
-            title="Pick stats/_stats.salakieli from your save folder, or the files in save00/persistent/flags"
+            title="Pick stats/_stats.salakieli from your save folder and the files in save00/persistent/flags"
           >
             <input type="file" multiple onChange={handleImport} />
             Import save
           </label>
+          {settings.stats ? <SaveStats stats={settings.stats} /> : null}
         </div>
         {importStatus ? (
           <div className={styles.importStatus} role="status">
@@ -151,6 +153,8 @@ export default function App() {
             collected={collected.spells}
             selectMode={settings.selectMode}
             spoilers={settings.spoilers}
+            counts={settings.counts.spells}
+            countLabel="Used"
             onToggle={toggleSpell}
           />
           <IconTable
@@ -160,6 +164,8 @@ export default function App() {
             collected={collected.enemies}
             selectMode={settings.selectMode}
             spoilers={settings.spoilers}
+            counts={settings.counts.enemies}
+            countLabel="Killed"
             onToggle={toggleEnemy}
           />
         </div>

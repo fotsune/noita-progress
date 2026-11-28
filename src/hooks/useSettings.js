@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 
 import {
   loadSettings,
-  mergeCollected,
+  mergeSave,
   saveSettings,
   toggleCollected,
 } from "../lib/settings";
@@ -28,10 +28,10 @@ export default function useSettings() {
     setSettings((current) => toggleCollected(current, category, id));
   }, []);
 
-  // Union the ids found in a save file with the ones already marked.
-  const addCollected = useCallback((found) => {
-    setSettings((current) => mergeCollected(current, found));
+  // Union what a save file brought with what is already marked.
+  const addSave = useCallback((found) => {
+    setSettings((current) => mergeSave(current, found));
   }, []);
 
-  return { settings, setSelectMode, setSpoilers, toggleItem, addCollected };
+  return { settings, setSelectMode, setSpoilers, toggleItem, addSave };
 }

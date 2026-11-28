@@ -21,6 +21,8 @@ export default function Icon({
   collected,
   selectMode = false,
   hidden = false,
+  usage,
+  usageLabel = "Used",
   onToggle,
 }) {
   // The game has the same quirk - it's counted in the header, but not actually displayed
@@ -49,6 +51,7 @@ export default function Icon({
   const id = `${prefix}-${icon.id}`;
   const health = icon.health || [];
   const locations = icon.spawn_locations || [];
+  const stats = icon.stats || [];
 
   return (
     <>
@@ -86,6 +89,12 @@ export default function Icon({
             {icon.description ? (
               <div className={styles.description}>{icon.description}</div>
             ) : null}
+            {typeof usage === "number" ? (
+              <div className={styles.stat}>
+                <span className={styles.statLabel}>{usageLabel}</span>
+                {usage} {usage === 1 ? "time" : "times"}
+              </div>
+            ) : null}
             {health.length ? (
               <div className={styles.stat}>
                 <span className={styles.statLabel}>Health</span>
@@ -99,6 +108,21 @@ export default function Icon({
                 ))}
               </div>
             ) : null}
+            {/* The numbers of the spell, straight from its wiki infobox, each with
+                the icon the game uses for it. */}
+            {stats.map(({ label, value, icon: source }, index) => (
+              <div className={styles.stat} key={`${label}-${index}`}>
+                {source ? (
+                  <img
+                    src={loadImage(source)}
+                    alt=""
+                    className={styles.statIcon}
+                  />
+                ) : null}
+                <span className={styles.statLabel}>{label}</span>
+                {value}
+              </div>
+            ))}
             {locations.length ? (
               <div className={styles.stat}>
                 <span className={styles.statLabel}>Spawns in</span>
@@ -129,10 +153,22 @@ export default function Icon({
 
 Icon.propTypes = {
   prefix: PropTypes.string.isRequired,
-  icon: PropTypes.object.isRequired,
+  icon: PropTypes.shape({
+    id: PropTypes.string.isRequired,
+    name: PropTypes.string,
+    stats: PropTypes.arrayOf(
+      PropTypes.shape({
+        label: PropTypes.string,
+        value: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
+        icon: PropTypes.string,
+      })
+    ),
+  }).isRequired,
   disabled: PropTypes.bool,
   collected: PropTypes.bool,
   selectMode: PropTypes.bool,
   hidden: PropTypes.bool,
+  usage: PropTypes.number,
+  usageLabel: PropTypes.string,
   onToggle: PropTypes.func,
 };

@@ -79,6 +79,58 @@ test("leaves health and locations out of the perk tooltip", () => {
   expect(document.body.textContent).not.toContain("Spawns in");
 });
 
+test("counts how often the save used a spell", () => {
+  const spell = {
+    ...perk,
+    id: "BOMB",
+    name: "Bomb",
+    stats: [
+      { label: "Type", value: "Projectile", icon: "img/spell_stats/Inventory_Icon_action_type.png" },
+      { label: "Mana Drain", value: "50", icon: "img/spell_stats/Inventory_Icon_mana_drain.png" },
+    ],
+  };
+
+  render(<Icon prefix="Spells" icon={spell} usage={3} countLabel="Used" />);
+  fireEvent.mouseEnter(screen.getByAltText(spell.name));
+
+  const text = document.body.textContent;
+  expect(text).toContain("Used");
+  expect(text).toContain("3 times");
+});
+
+test("shows every number of a spell with its own icon", () => {
+  const spell = {
+    ...perk,
+    id: "BOMB",
+    name: "Bomb",
+    stats: [
+      { label: "Type", value: "Projectile", icon: "img/spell_stats/Inventory_Icon_action_type.png" },
+      { label: "Mana Drain", value: "50", icon: "img/spell_stats/Inventory_Icon_mana_drain.png" },
+      { label: "Cast Delay", value: "=0.33s", icon: "img/spell_stats/Inventory_Icon_fire_rate_wait.png" },
+    ],
+  };
+
+  render(<Icon prefix="Spells" icon={spell} />);
+  fireEvent.mouseEnter(screen.getByAltText(spell.name));
+
+  const text = document.body.textContent;
+  expect(text).toContain("Type");
+  expect(text).toContain("Projectile");
+  expect(text).toContain("Mana Drain");
+  expect(text).toContain("50");
+  expect(text).toContain("Cast Delay");
+  expect(text).toContain("=0.33s");
+  // Each number gets its own copy of the icon the game uses for it.
+  expect(document.body.querySelectorAll('img[alt=""]')).toHaveLength(3);
+});
+
+test("shows no spell numbers for a perk", () => {
+  render(<Icon prefix="Perks" icon={perk} />);
+  fireEvent.mouseEnter(screen.getByAltText(perk.name));
+
+  expect(document.body.querySelectorAll('img[alt=""]')).toHaveLength(0);
+});
+
 test("hides uncollected perks while spoilers are off", () => {
   const { container } = render(
     <IconTable
