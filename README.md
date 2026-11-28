@@ -46,7 +46,8 @@ files - it is scraped from the wiki page
 [Enemy Information Table](https://noita.wiki.gg/wiki/Enemy_Information_Table) and stored next to the icons
 in `src/icons.json` (as `health` and `spawn_locations`).
 
-It only touches the entries of `enemies`, so it can be re-run on its own:
+It only touches the entries of `enemies`, so it can be re-run on its own - and
+`scraper/generate_icons_json.py` runs it as its last step, so a full regeneration keeps the data:
 
 ```sh
 python3 scraper/enemy_info.py
