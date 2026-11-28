@@ -2,6 +2,7 @@ import sys
 import json
 
 import enemy_info
+import spell_info
 from enemies import get_enemies
 from perks import get_perks
 from spells import get_spells
@@ -21,3 +22,10 @@ if __name__ == "__main__":
         enemy_info.main()
     except Exception as error:
         print(f"skipped enemy health and spawn locations: {error}", file=sys.stderr)
+
+    # The numbers of a spell come from the infobox of its own wiki page, so they
+    # are filled after the links are known; an offline run keeps the old ones.
+    try:
+        spell_info.main()
+    except Exception as error:
+        print(f"skipped spell numbers: {error}", file=sys.stderr)
