@@ -67,6 +67,8 @@ test("shows the health and the spawn locations of an enemy", () => {
   expect(text).toContain("100 \u00b7 250 (The Vault)");
   expect(text).toContain("Spawns in");
   expect(text).toContain("Forest, The Tower");
+  // The health value is followed by the little heart icon.
+  expect(document.body.querySelector("img.heart")).not.toBeNull();
 });
 
 test("leaves health and locations out of the perk tooltip", () => {

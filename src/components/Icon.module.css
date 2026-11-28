@@ -99,6 +99,15 @@
   content: ": ";
 }
 
+/* A small pixel heart from the wiki, right after the health value. */
+.heart {
+  width: 1em;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  image-rendering: pixelated;
+}
+
 .wiki {
   color: var(--font-color-muted);
 }

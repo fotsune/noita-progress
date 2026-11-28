@@ -2,6 +2,7 @@ import PropTypes from "prop-types";
 import { Tooltip } from "react-tooltip";
 
 import styles from "./Icon.module.css";
+import heart from "../img/heart.png";
 
 function loadImage(path) {
   return require(`../${path}`);
@@ -92,6 +93,7 @@ export default function Icon({
               <div className={styles.stat}>
                 <span className={styles.statLabel}>Health</span>
                 {health}
+                <img src={heart} alt="" className={styles.heart} />
               </div>
             ) : null}
             {locations.length ? (
