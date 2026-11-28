@@ -112,7 +112,7 @@ const bomb = {
   stats: [
     stat("name", "Type", "Projectile"),
     stat("manaDrain", "Mana Drain", "50"),
-    stat("radius", "Explosion Radius", "60"),
+    stat("radius", "Radius", "60"),
     stat("castDelay", "Cast Delay", "0.33s"),
     stat("speedMin", "Initial Speed", "60"),
     // Not worth showing next to the rest.
@@ -129,7 +129,7 @@ test("shows only the numbers of a spell that tell the most", () => {
   expect(text).toContain("Type");
   expect(text).toContain("Projectile");
   expect(text).toContain("Mana Drain");
-  expect(text).toContain("Explosion Radius");
+  expect(text).toContain("Radius");
   expect(text).toContain("Cast Delay");
   expect(text).toContain("Initial Speed");
   expect(text).not.toContain("Gravity");
@@ -148,7 +148,7 @@ test("keeps the wiki order inside a group and a gap between the groups", () => {
   expect(labels).toEqual([
     "Type",
     "Mana Drain",
-    "Explosion Radius",
+    "Radius",
     "Cast Delay",
     "Initial Speed",
   ]);

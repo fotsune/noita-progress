@@ -4654,7 +4654,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "60",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -4718,7 +4718,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -4806,7 +4806,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -4900,7 +4900,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "12",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -4982,7 +4982,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5088,7 +5088,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5182,7 +5182,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5276,7 +5276,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5376,7 +5376,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "6",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5470,7 +5470,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "6",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5564,7 +5564,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "6",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5734,7 +5734,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5828,7 +5828,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -5922,7 +5922,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6016,7 +6016,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6092,7 +6092,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6174,7 +6174,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6256,7 +6256,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6332,7 +6332,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6396,7 +6396,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6478,7 +6478,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6590,7 +6590,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6742,7 +6742,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6824,7 +6824,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6912,7 +6912,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -6994,7 +6994,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7082,7 +7082,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7164,7 +7164,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7246,7 +7246,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "4",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7334,7 +7334,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "4",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7716,7 +7716,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7828,7 +7828,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -7940,7 +7940,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8046,7 +8046,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8152,7 +8152,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "7",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8264,7 +8264,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8364,7 +8364,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8464,7 +8464,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8552,7 +8552,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "32",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8640,7 +8640,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "42",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8734,7 +8734,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "7",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8840,7 +8840,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "7",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -8946,7 +8946,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "25",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9052,7 +9052,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "40",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9158,7 +9158,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "7",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9264,7 +9264,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "16",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9364,7 +9364,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9458,7 +9458,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9546,7 +9546,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9652,7 +9652,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9804,7 +9804,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -9874,7 +9874,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "25",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10038,7 +10038,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10120,7 +10120,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "3",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10208,7 +10208,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "3",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10308,7 +10308,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "35",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10390,7 +10390,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10700,7 +10700,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "6",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10788,7 +10788,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "7",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -10882,7 +10882,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "3",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -11286,7 +11286,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -11760,7 +11760,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -11836,7 +11836,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "45",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -11918,7 +11918,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "8",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12012,7 +12012,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12100,7 +12100,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "9",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12176,7 +12176,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12264,7 +12264,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "10",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12352,7 +12352,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12510,7 +12510,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "28",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12574,7 +12574,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "16",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12632,7 +12632,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "4",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -12826,7 +12826,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "20",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13090,7 +13090,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "180",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13166,7 +13166,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "320",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13224,7 +13224,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "60",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13282,7 +13282,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "40",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13340,7 +13340,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13422,7 +13422,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "4",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13504,7 +13504,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13602,7 +13602,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "3",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -13642,7 +13642,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "3",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -13682,7 +13682,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "40",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13734,7 +13734,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "60",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13804,7 +13804,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -13922,7 +13922,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14040,7 +14040,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14158,7 +14158,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14252,7 +14252,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "9",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14334,7 +14334,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "50",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14398,7 +14398,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "7",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14462,7 +14462,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14538,7 +14538,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "25",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -14638,7 +14638,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "35",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -15240,7 +15240,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "20",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -15316,7 +15316,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -15404,7 +15404,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -15584,7 +15584,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "0",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -15648,7 +15648,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "0",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -15712,7 +15712,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "0",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16182,7 +16182,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16246,7 +16246,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16316,7 +16316,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16404,7 +16404,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16486,7 +16486,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16598,7 +16598,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "250",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16716,7 +16716,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "400",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -16822,7 +16822,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -18272,7 +18272,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -18312,7 +18312,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -19850,7 +19850,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-10",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -20100,7 +20100,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "+15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -20146,7 +20146,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "+4",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -20478,7 +20478,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "15",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -20542,7 +20542,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "35",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -20606,7 +20606,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "30",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -20676,7 +20676,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "9",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -20740,7 +20740,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "12",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -20810,7 +20810,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "28",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -21394,7 +21394,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "1",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -22572,7 +22572,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "35",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -23030,7 +23030,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "12",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -23106,7 +23106,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "12",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -23164,7 +23164,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "2",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -23264,7 +23264,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "22",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -23570,7 +23570,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "25",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -24188,7 +24188,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-5",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -24344,7 +24344,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "0",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 },
@@ -26590,7 +26590,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-5",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -26636,7 +26636,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-10",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -26682,7 +26682,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-20",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }
@@ -26740,7 +26740,7 @@
                 },
                 {
                     "source": "radius",
-                    "label": "Explosion Radius",
+                    "label": "Radius",
                     "value": "-40",
                     "icon": "img/spell_stats/Inventory_Icon_explosion_radius.png"
                 }

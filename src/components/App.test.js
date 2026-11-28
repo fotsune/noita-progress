@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 
 import App from "./App";
 import { STORAGE_KEY, loadSettings } from "../lib/settings";
@@ -128,6 +128,11 @@ test("imports the unlocks of a save file into the progress", async () => {
       files: [{ name: "action_bomb" }, { name: "enemy_sheep" }, { name: "sheep" }],
     },
   });
+
+  // The import is async, and React 18 commits what its promise set only when act
+  // runs - waiting alone leaves the page on "Reading the save...".
+  // eslint-disable-next-line testing-library/no-unnecessary-act
+  await act(async () => {});
 
   expect(await screen.findByText("Imported 1 spells, 1 enemies")).toBeInTheDocument();
   expect(loadSettings().collected.spells).toEqual(["BOMB"]);

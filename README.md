@@ -44,7 +44,7 @@ The file picker accepts several files at once, and two kinds are understood:
 
 Besides the unlocks, the stats file says what the run was like, and the site shows it right next to the
 control: the number of endings seen (wins), deaths, the best streak, the total playtime, the current HP
-and gold, kills, items collected and places visited - the best run is in the hint of a label. Counters
+and gold, kills and items collected - the best run is in the hint of a label. Counters
 are kept as high as any imported file said - counting only grows - and the totals of a run are replaced
 by the newest import, since they describe one state of the save.
 
@@ -83,8 +83,8 @@ python3 scraper/enemy_info.py
 ### Spell numbers
 
 The tooltip of a spell shows its numbers, each with the icon the game draws for it, in three groups
-separated by an empty line: the type, mana drain and uses; then the damage types, the explosion radius
-and the speed; then the cast delay, recharge time, spread and initial speed. The wiki infobox lists a
+separated by an empty line: the type, mana drain and uses; then the damage types, the radius and the
+speed; then the cast delay, recharge time, spread and initial speed. The wiki infobox lists a
 dozen more (gravity, mass, friction, bounces), and those are kept in the data but not shown - the list
 of what is shown is `STAT_GROUPS` in [src/components/Icon.js](src/components/Icon.js). None of that is
 in the game files: it is scraped from the infobox of the spell's own wiki page (the same

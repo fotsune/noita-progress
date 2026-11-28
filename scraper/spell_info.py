@@ -45,9 +45,10 @@ SKIPPED_SOURCES = {"image", "description", "baseName", "spellTier", "price", "id
 # Where to find or how to unlock a spell is a spoiler of its own, so it stays out.
 SKIPPED_SOURCES.add("unlockCondition")
 
-# A few blocks have no label in the infobox at all - the material spells say
-# where they can be found under a bare list - so they get a name of ours.
-SOURCE_LABELS = {"biomes": "Spawns in"}
+# Labels of our own: a few blocks have none in the infobox at all (the material
+# spells say where they can be found under a bare list), and a tooltip reads
+# better without the "Explosion" the wiki puts in front of the radius.
+SOURCE_LABELS = {"biomes": "Spawns in", "radius": "Radius"}
 
 # Wiki titles the generated ones miss: the game says "Anti-gravity", the wiki
 # "Anti-Gravity", and the four weakening curses share one page.
@@ -270,8 +271,10 @@ def kept(box):
         if item["source"] in SKIPPED_SOURCES or item["source"] in seen:
             continue
         seen.add(item["source"])
-        if not item["label"].strip():
-            item["label"] = SOURCE_LABELS.get(item["source"], item["source"])
+        if item["source"] in SOURCE_LABELS:
+            item["label"] = SOURCE_LABELS[item["source"]]
+        elif not item["label"].strip():
+            item["label"] = item["source"]
         stats.append(item)
     return stats
 

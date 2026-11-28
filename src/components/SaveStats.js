@@ -14,8 +14,6 @@ function chips(stats) {
     { label: "Gold", value: stats.gold, hint: `Most gold in one run: ${stats.best.gold}` },
     { label: "Kills", value: stats.kills, hint: `Most kills in one run: ${stats.best.kills}` },
     { label: "Items", value: stats.items },
-    { label: "Places", value: stats.places },
-    { label: "Hearts", value: stats.heartContainers },
   ];
 }
 

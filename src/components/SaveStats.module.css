@@ -3,8 +3,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 2px 12px;
-  max-width: calc(90px * var(--zoom));
+  gap: 4px 18px;
+  max-width: calc(150px * var(--zoom));
   font-size: calc(5px * var(--zoom));
   line-height: 1.2;
 }
