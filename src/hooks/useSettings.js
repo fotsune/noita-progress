@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 
-import { loadSettings, saveSettings, toggleCollectedPerk } from "../lib/settings";
+import { loadSettings, saveSettings, toggleCollected } from "../lib/settings";
 
 // Keep the settings in React state and mirror every change into localStorage.
 export default function useSettings() {
@@ -18,9 +18,10 @@ export default function useSettings() {
     setSettings((current) => ({ ...current, spoilers }));
   }, []);
 
-  const togglePerk = useCallback((perkId) => {
-    setSettings((current) => toggleCollectedPerk(current, perkId));
+  // Flip one entry of one collection, e.g. ("spells", "BOMB").
+  const toggleItem = useCallback((category, id) => {
+    setSettings((current) => toggleCollected(current, category, id));
   }, []);
 
-  return { settings, setSelectMode, setSpoilers, togglePerk };
+  return { settings, setSelectMode, setSpoilers, toggleItem };
 }
