@@ -82,9 +82,12 @@ python3 scraper/enemy_info.py
 
 ### Spell numbers
 
-The tooltip of a spell shows its numbers - the type, mana drain, uses, damage, explosion, radius,
-cast delay, recharge time, spread, speed and so on - each with the icon the game draws for it. None of
-that is in the game files: it is scraped from the infobox of the spell's own wiki page (the same
+The tooltip of a spell shows its numbers, each with the icon the game draws for it, in three groups
+separated by an empty line: the type, mana drain and uses; then the damage types, the explosion radius
+and the speed; then the cast delay, recharge time, spread and initial speed. The wiki infobox lists a
+dozen more (gravity, mass, friction, bounces), and those are kept in the data but not shown - the list
+of what is shown is `STAT_GROUPS` in [src/components/Icon.js](src/components/Icon.js). None of that is
+in the game files: it is scraped from the infobox of the spell's own wiki page (the same
 [Spell Information Table](https://noita.wiki.gg/wiki/Spell_Information_Table) links to), so a spell
 that the table leaves out still gets its numbers. The label icons are downloaded into
 `src/img/spell_stats/` and the numbers are stored next to the icons in `src/icons.json` (as `stats`).

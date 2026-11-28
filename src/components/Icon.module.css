@@ -86,7 +86,12 @@
   color: var(--font-color);
 }
 
-/* Enemy health and spawn locations, taken from the wiki's enemy table. */
+/* Enemy health and spawn locations, taken from the wiki's enemy table, and the
+   numbers of a spell - an empty line between the groups of the latter. */
+.statGroup + .statGroup {
+  margin-top: 16px;
+}
+
 .stat {
   margin-bottom: 8px;
 }

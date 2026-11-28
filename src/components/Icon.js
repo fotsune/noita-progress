@@ -8,6 +8,36 @@ function loadImage(path) {
   return require(`../${path}`);
 }
 
+// The numbers a spell shows, in the order they are worth reading. The wiki lists a
+// dozen more (gravity, mass, friction, bounces), but all of them at once turns the
+// tooltip into a wall, so only these three groups stay, with a gap between them.
+const DAMAGE_SOURCES = [
+  "damageProjectile",
+  "damageExplosion",
+  "damageFire",
+  "damageSlice",
+  "damageElectric",
+  "damageMelee",
+  "damageHoly",
+  "damageIce",
+  "damageDrill",
+  "damageHealing",
+];
+
+const STAT_GROUPS = [
+  // A spell names its type either "name" or "type", depending on the page.
+  ["name", "type", "manaDrain", "uses"],
+  [...DAMAGE_SOURCES, "radius", "speedMod"],
+  ["castDelay", "rechargeDelay", "spread", "spreadMod", "speedMin"],
+];
+
+// The kept numbers of a spell, one list per group, groups without any dropped.
+export function statGroups(stats) {
+  return STAT_GROUPS.map((sources) =>
+    sources.flatMap((source) => stats.filter((stat) => stat.source === source))
+  ).filter((group) => group.length > 0);
+}
+
 // Enemy health comes as one entry per biome it differs in; "Normal" is the default one,
 // so it is not worth repeating next to the number.
 export function biomeLabel(where) {
@@ -51,7 +81,7 @@ export default function Icon({
   const id = `${prefix}-${icon.id}`;
   const health = icon.health || [];
   const locations = icon.spawn_locations || [];
-  const stats = icon.stats || [];
+  const groups = statGroups(icon.stats || []);
 
   return (
     <>
@@ -110,17 +140,21 @@ export default function Icon({
             ) : null}
             {/* The numbers of the spell, straight from its wiki infobox, each with
                 the icon the game uses for it. */}
-            {stats.map(({ label, value, icon: source }, index) => (
-              <div className={styles.stat} key={`${label}-${index}`}>
-                {source ? (
-                  <img
-                    src={loadImage(source)}
-                    alt=""
-                    className={styles.statIcon}
-                  />
-                ) : null}
-                <span className={styles.statLabel}>{label}</span>
-                {value}
+            {groups.map((group, index) => (
+              <div className={styles.statGroup} key={index}>
+                {group.map(({ label, value, icon: source }, row) => (
+                  <div className={styles.stat} key={`${label}-${row}`}>
+                    {source ? (
+                      <img
+                        src={loadImage(source)}
+                        alt=""
+                        className={styles.statIcon}
+                      />
+                    ) : null}
+                    <span className={styles.statLabel}>{label}</span>
+                    {value}
+                  </div>
+                ))}
               </div>
             ))}
             {locations.length ? (
@@ -158,6 +192,7 @@ Icon.propTypes = {
     name: PropTypes.string,
     stats: PropTypes.arrayOf(
       PropTypes.shape({
+        source: PropTypes.string,
         label: PropTypes.string,
         value: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
         icon: PropTypes.string,

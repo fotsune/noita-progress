@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 
-import Icon, { biomeLabel } from "./Icon";
+import Icon, { biomeLabel, statGroups } from "./Icon";
 import IconTable from "./IconTable";
 
 const perk = {
@@ -98,30 +98,64 @@ test("counts how often the save used a spell", () => {
   expect(text).toContain("3 times");
 });
 
-test("shows every number of a spell with its own icon", () => {
-  const spell = {
-    ...perk,
-    id: "BOMB",
-    name: "Bomb",
-    stats: [
-      { label: "Type", value: "Projectile", icon: "img/spell_stats/Inventory_Icon_action_type.png" },
-      { label: "Mana Drain", value: "50", icon: "img/spell_stats/Inventory_Icon_mana_drain.png" },
-      { label: "Cast Delay", value: "=0.33s", icon: "img/spell_stats/Inventory_Icon_fire_rate_wait.png" },
-    ],
-  };
+const stat = (source, label, value) => ({
+  source,
+  label,
+  value,
+  icon: "img/spell_stats/Inventory_Icon_action_type.png",
+});
 
-  render(<Icon prefix="Spells" icon={spell} />);
-  fireEvent.mouseEnter(screen.getByAltText(spell.name));
+const bomb = {
+  ...perk,
+  id: "BOMB",
+  name: "Bomb",
+  stats: [
+    stat("name", "Type", "Projectile"),
+    stat("manaDrain", "Mana Drain", "50"),
+    stat("radius", "Explosion Radius", "60"),
+    stat("castDelay", "Cast Delay", "0.33s"),
+    stat("speedMin", "Initial Speed", "60"),
+    // Not worth showing next to the rest.
+    stat("gravity", "Gravity", "120"),
+    stat("mass", "Mass", "0.2"),
+  ],
+};
+
+test("shows only the numbers of a spell that tell the most", () => {
+  render(<Icon prefix="Spells" icon={bomb} />);
+  fireEvent.mouseEnter(screen.getByAltText(bomb.name));
 
   const text = document.body.textContent;
   expect(text).toContain("Type");
   expect(text).toContain("Projectile");
   expect(text).toContain("Mana Drain");
-  expect(text).toContain("50");
+  expect(text).toContain("Explosion Radius");
   expect(text).toContain("Cast Delay");
-  expect(text).toContain("=0.33s");
+  expect(text).toContain("Initial Speed");
+  expect(text).not.toContain("Gravity");
+  expect(text).not.toContain("Mass");
   // Each number gets its own copy of the icon the game uses for it.
-  expect(document.body.querySelectorAll('img[alt=""]')).toHaveLength(3);
+  expect(document.body.querySelectorAll('img[alt=""]')).toHaveLength(5);
+});
+
+test("keeps the wiki order inside a group and a gap between the groups", () => {
+  const { container } = render(<Icon prefix="Spells" icon={bomb} />);
+  fireEvent.mouseEnter(screen.getByAltText(bomb.name));
+
+  const labels = [...container.ownerDocument.body.querySelectorAll('img[alt=""] + span')].map(
+    (node) => node.textContent
+  );
+  expect(labels).toEqual([
+    "Type",
+    "Mana Drain",
+    "Explosion Radius",
+    "Cast Delay",
+    "Initial Speed",
+  ]);
+
+  // Three groups of numbers, the empty line between them being a margin.
+  expect(statGroups(bomb.stats)).toHaveLength(3);
+  expect(statGroups(bomb.stats).map((group) => group.length)).toEqual([2, 1, 2]);
 });
 
 test("shows no spell numbers for a perk", () => {
