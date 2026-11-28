@@ -73,6 +73,57 @@
   align-items: center;
 }
 
+/* Search field and the two checkboxes sit on one row above the tables. */
+.controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--font-color-muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* The native checkbox is invisible, the box below draws the actual control. */
+.toggle input[type="checkbox"] {
+  all: unset;
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+
+.toggleBox {
+  box-sizing: border-box;
+  width: calc(5px * var(--zoom));
+  height: calc(5px * var(--zoom));
+  border: 2px solid var(--gray);
+  background-color: rgb(15, 14, 14);
+}
+
+.toggle input[type="checkbox"]:checked + .toggleBox {
+  background-color: var(--active-yellow);
+  box-shadow: inset 0 0 0 2px rgb(15, 14, 14);
+}
+
+.toggle input[type="checkbox"]:focus-visible + .toggleBox {
+  border-color: var(--focus-yellow);
+}
+
+.toggle:hover {
+  color: var(--active-yellow);
+}
+
+.toggleLabel {
+  line-height: 1;
+}
+
 input {
   all: unset;
 

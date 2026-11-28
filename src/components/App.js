@@ -4,6 +4,7 @@ import data from "../icons.json";
 import Hamis from "../img/longleg.png";
 import styles from "./App.module.css";
 import IconTable from "./IconTable";
+import useSettings from "../hooks/useSettings";
 
 const MATCH_LETTER = /^[a-zA-Z]$/;
 
@@ -12,12 +13,34 @@ function mapFilter(text) {
     item.name.toLowerCase().includes(text) ? item : { ...item, disabled: true };
 }
 
+// A small checkbox styled like the rest of the page.
+function Toggle({ label, checked, onChange }) {
+  return (
+    <label className={styles.toggle}>
+      <input
+        type="checkbox"
+        checked={checked}
+        onChange={(e) => onChange(e.target.checked)}
+      />
+      <span className={styles.toggleBox} aria-hidden="true" />
+      <span className={styles.toggleLabel}>{label}</span>
+    </label>
+  );
+}
+
 export default function App() {
   const [filter, setFilter] = useState("");
+  const { settings, setSelectMode, setSpoilers, togglePerk } = useSettings();
 
   const perks = useMemo(() => data.perks.map(mapFilter(filter)), [filter]);
   const spells = useMemo(() => data.spells.map(mapFilter(filter)), [filter]);
   const enemies = useMemo(() => data.enemies.map(mapFilter(filter)), [filter]);
+
+  // A Set of collected perk ids, so every tile can be checked in constant time.
+  const collectedPerks = useMemo(
+    () => new Set(settings.collectedPerks),
+    [settings.collectedPerks]
+  );
 
   useEffect(() => {
     const handler = function (e) {
@@ -35,14 +58,34 @@ export default function App() {
   return (
     <div className={styles.container}>
       <div className={styles.filter}>
-        <input
-          placeholder="Search"
-          id="filter"
-          value={filter}
-          onInput={(e) => setFilter(e.target.value.toLowerCase())}
-        />
+        <div className={styles.controls}>
+          <input
+            placeholder="Search"
+            id="filter"
+            value={filter}
+            onInput={(e) => setFilter(e.target.value.toLowerCase())}
+          />
+          <Toggle
+            label="Select"
+            checked={settings.selectMode}
+            onChange={setSelectMode}
+          />
+          <Toggle
+            label="Spoilers"
+            checked={settings.spoilers}
+            onChange={setSpoilers}
+          />
+        </div>
         <div className={styles.tables}>
-          <IconTable name="Perks" icons={perks} columns={9} />
+          <IconTable
+            name="Perks"
+            icons={perks}
+            columns={9}
+            collected={collectedPerks}
+            selectMode={settings.selectMode}
+            spoilers={settings.spoilers}
+            onToggle={togglePerk}
+          />
           <IconTable name="Spells" icons={spells} columns={12} />
           <IconTable name="Enemies" icons={enemies} columns={9} />
         </div>

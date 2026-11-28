@@ -7,14 +7,32 @@ function loadImage(path) {
   return require(`../${path}`);
 }
 
-export default function Icon({ prefix, icon, disabled = false }) {
+export default function Icon({
+  prefix,
+  icon,
+  disabled = false,
+  collected,
+  selectMode = false,
+  hidden = false,
+  onToggle,
+}) {
   // The game has the same quirk - it's counted in the header, but not actually displayed
   if (icon.id === "turret_right") {
     return null;
   }
 
   const handleClick = () => {
-    if (disabled || !icon.wiki_url) {
+    if (disabled) {
+      return;
+    }
+
+    // In select mode a click marks the perk instead of leaving for the wiki.
+    if (selectMode && onToggle) {
+      onToggle(icon.id);
+      return;
+    }
+
+    if (!icon.wiki_url) {
       return;
     }
 
@@ -28,6 +46,8 @@ export default function Icon({ prefix, icon, disabled = false }) {
       <div
         className={styles.container}
         aria-disabled={disabled}
+        data-collected={collected ? "true" : undefined}
+        data-hidden={hidden ? "true" : undefined}
         id={id}
         onClick={handleClick}
       >
@@ -57,7 +77,17 @@ export default function Icon({ prefix, icon, disabled = false }) {
             {icon.description ? (
               <div className={styles.description}>{icon.description}</div>
             ) : null}
-            {icon.wiki_url ? (
+            {typeof collected === "boolean" ? (
+              <div className={styles.state}>
+                {collected ? "Collected" : "Not collected yet"}
+              </div>
+            ) : null}
+            {selectMode ? (
+              <div className={styles.wiki}>
+                {collected ? "Click to unmark it" : "Click to mark it as collected"}
+              </div>
+            ) : null}
+            {!selectMode && icon.wiki_url ? (
               <div className={styles.wiki}>
                 Wiki page available, click the icon!
               </div>
@@ -72,4 +102,9 @@ export default function Icon({ prefix, icon, disabled = false }) {
 Icon.propTypes = {
   prefix: PropTypes.string.isRequired,
   icon: PropTypes.object.isRequired,
+  disabled: PropTypes.bool,
+  collected: PropTypes.bool,
+  selectMode: PropTypes.bool,
+  hidden: PropTypes.bool,
+  onToggle: PropTypes.func,
 };

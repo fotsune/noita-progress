@@ -20,6 +20,28 @@
   transform: scale(120%);
 }
 
+/* Perks that are not collected yet are just a dark tile until the pointer reveals them. */
+.container[data-hidden="true"] .icon,
+.container[data-hidden="true"] .background {
+  visibility: hidden;
+}
+
+.container[data-hidden="true"]:hover .icon,
+.container[data-hidden="true"]:hover .background {
+  visibility: visible;
+}
+
+/* A small yellow dot marks a collected perk. */
+.container[data-collected="true"]::after {
+  content: "";
+  position: absolute;
+  top: calc(1px * var(--zoom));
+  right: calc(1px * var(--zoom));
+  width: calc(2px * var(--zoom));
+  height: calc(2px * var(--zoom));
+  background-color: var(--active-yellow);
+}
+
 .background {
   height: calc(20px * var(--zoom));
   width: calc(20px * var(--zoom));
@@ -56,6 +78,11 @@
 
 .description {
   margin-bottom: 16px;
+}
+
+.state {
+  margin-bottom: 16px;
+  color: var(--font-color);
 }
 
 .wiki {
