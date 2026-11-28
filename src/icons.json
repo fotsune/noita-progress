@@ -6,7 +6,16 @@
             "name": "Min\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Min\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Min\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "100"
+                }
+            ],
+            "spawn_locations": [
+                "Forest"
+            ]
         },
         {
             "id": "sheep",
@@ -14,7 +23,16 @@
             "name": "Lammas",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Lammas"
+            "wiki_url": "https://noita.wiki.gg/wiki/Lammas",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2.5"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "sheep_bat",
@@ -22,7 +40,14 @@
             "name": "Lentolammas",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Lentolammas"
+            "wiki_url": "https://noita.wiki.gg/wiki/Lentolammas",
+            "health": [
+                {
+                    "where": null,
+                    "health": "7.5"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "sheep_fly",
@@ -30,7 +55,14 @@
             "name": "Suhiseva lammas",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Suhiseva lammas"
+            "wiki_url": "https://noita.wiki.gg/wiki/Suhiseva lammas",
+            "health": [
+                {
+                    "where": null,
+                    "health": "5"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "scorpion",
@@ -38,7 +70,20 @@
             "name": "Skorpioni",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Skorpioni"
+            "wiki_url": "https://noita.wiki.gg/wiki/Skorpioni",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2.5"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid",
+                "Temple of the Art",
+                "Watchtower",
+                "Wizards' Den",
+                "Desert"
+            ]
         },
         {
             "id": "fish",
@@ -46,7 +91,19 @@
             "name": "Ev\u00e4k\u00e4s",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Ev\u00e4k\u00e4s"
+            "wiki_url": "https://noita.wiki.gg/wiki/Ev\u00e4k\u00e4s",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2.5"
+                }
+            ],
+            "spawn_locations": [
+                "Forest",
+                "Holy Mountain",
+                "Lake",
+                "Hiisi Base"
+            ]
         },
         {
             "id": "fish_large",
@@ -54,7 +111,17 @@
             "name": "Suurev\u00e4k\u00e4s",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Suurev\u00e4k\u00e4s"
+            "wiki_url": "https://noita.wiki.gg/wiki/Suurev\u00e4k\u00e4s",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2.5"
+                }
+            ],
+            "spawn_locations": [
+                "Lake",
+                "Snowy Depths"
+            ]
         },
         {
             "id": "duck",
@@ -62,7 +129,16 @@
             "name": "Ankka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Ankka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Ankka",
+            "health": [
+                {
+                    "where": null,
+                    "health": "3"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "wolf",
@@ -70,7 +146,17 @@
             "name": "Susi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Susi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Susi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "15"
+                }
+            ],
+            "spawn_locations": [
+                "Lake",
+                "The Tower"
+            ]
         },
         {
             "id": "deer",
@@ -78,7 +164,16 @@
             "name": "Nelikoipi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Nelikoipi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Nelikoipi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "20"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "elk",
@@ -86,7 +181,16 @@
             "name": "Poro",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Poro"
+            "wiki_url": "https://noita.wiki.gg/wiki/Poro",
+            "health": [
+                {
+                    "where": null,
+                    "health": "25"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "eel",
@@ -94,7 +198,16 @@
             "name": "Nahkiainen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Nahkiainen"
+            "wiki_url": "https://noita.wiki.gg/wiki/Nahkiainen",
+            "health": [
+                {
+                    "where": null,
+                    "health": "500"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "zombie_weak",
@@ -102,7 +215,16 @@
             "name": "Heikkohurtta",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Heikkohurtta"
+            "wiki_url": "https://noita.wiki.gg/wiki/Heikkohurtta",
+            "health": [
+                {
+                    "where": null,
+                    "health": "5"
+                }
+            ],
+            "spawn_locations": [
+                "Mines"
+            ]
         },
         {
             "id": "zombie",
@@ -110,7 +232,21 @@
             "name": "Hurtta",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hurtta"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hurtta",
+            "health": [
+                {
+                    "where": null,
+                    "health": "12.5"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Fungal Caverns",
+                "Forest",
+                "Desert",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "miner_weak",
@@ -118,7 +254,17 @@
             "name": "Tappurahiisil\u00e4inen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Tappurahiisil\u00e4inen"
+            "wiki_url": "https://noita.wiki.gg/wiki/Tappurahiisil\u00e4inen",
+            "health": [
+                {
+                    "where": null,
+                    "health": "11"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines"
+            ]
         },
         {
             "id": "miner",
@@ -126,7 +272,22 @@
             "name": "Tappurahiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Tappurahiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Tappurahiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "25"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Coal Pits",
+                "Hiisi Base",
+                "Forest",
+                "Desert",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "miner_fire",
@@ -134,7 +295,18 @@
             "name": "Tulihiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Tulihiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Tulihiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "50"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Coal Pits",
+                "The Tower"
+            ]
         },
         {
             "id": "miner_santa",
@@ -142,7 +314,18 @@
             "name": "Jouluhiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Jouluhiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Jouluhiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "100"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines",
+                "Coal Pits"
+            ]
         },
         {
             "id": "miner_chef",
@@ -150,7 +333,16 @@
             "name": "Kokkihiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kokkihiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kokkihiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "25"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base"
+            ]
         },
         {
             "id": "goblin_bomb",
@@ -158,7 +350,17 @@
             "name": "S\u00e4hik\u00e4ismennink\u00e4inen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/S\u00e4hik\u00e4ismennink\u00e4inen"
+            "wiki_url": "https://noita.wiki.gg/wiki/S\u00e4hik\u00e4ismennink\u00e4inen",
+            "health": [
+                {
+                    "where": null,
+                    "health": "25"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "The Tower"
+            ]
         },
         {
             "id": "shotgunner_weak",
@@ -166,7 +368,16 @@
             "name": "Heikko haulikkohiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Heikko haulikkohiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Heikko haulikkohiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "9"
+                }
+            ],
+            "spawn_locations": [
+                "Mines"
+            ]
         },
         {
             "id": "shotgunner",
@@ -174,7 +385,22 @@
             "name": "Haulikkohiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Haulikkohiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Haulikkohiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "22.5"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Coal Pits",
+                "Snowy Depths",
+                "Hiisi Base",
+                "Desert",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_smg",
@@ -182,7 +408,31 @@
             "name": "Rynkkyhiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Rynkkyhiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Rynkkyhiisi",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "25"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "50"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "Underground Jungle",
+                "The Vault",
+                "Temple of the Art",
+                "Sandcave",
+                "Desert Chasm",
+                "Frozen Vault",
+                "Snowy Chasm",
+                "Desert",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_grenade",
@@ -190,7 +440,30 @@
             "name": "Kranuhiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kranuhiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kranuhiisi",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "25"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "50"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "Underground Jungle",
+                "The Vault",
+                "Temple of the Art",
+                "Sandcave",
+                "Desert Chasm",
+                "Frozen Vault",
+                "Snowy Chasm",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_mine",
@@ -198,7 +471,32 @@
             "name": "Miinankylv\u00e4j\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Miinankylv\u00e4j\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Miinankylv\u00e4j\u00e4",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "75"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "150"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "175"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "Snowy Depths",
+                "Hiisi Base",
+                "Underground Jungle",
+                "The Vault",
+                "Sandcave",
+                "Frozen Vault",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_heal",
@@ -206,7 +504,25 @@
             "name": "Parantajahiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Parantajahiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Parantajahiisi",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "17.5"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "50"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base",
+                "Underground Jungle",
+                "The Vault",
+                "Sandcave",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_glue",
@@ -214,7 +530,19 @@
             "name": "Liimahiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Liimahiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Liimahiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "55"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "The Vault",
+                "Frozen Vault",
+                "Power Plant"
+            ]
         },
         {
             "id": "scavenger_invis",
@@ -222,7 +550,18 @@
             "name": "H\u00e4ivehiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4ivehiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4ivehiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "37.5"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Frozen Vault",
+                "Sandcave"
+            ]
         },
         {
             "id": "scavenger_shield",
@@ -230,7 +569,18 @@
             "name": "Kilpihiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kilpihiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kilpihiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "45"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_poison",
@@ -238,7 +588,23 @@
             "name": "Myrkkyhiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Myrkkyhiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Myrkkyhiisi",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "150"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "Temple of the Art",
+                "Sandcave",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_clusterbomb",
@@ -246,7 +612,24 @@
             "name": "Isohiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Isohiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Isohiisi",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "150"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base",
+                "Underground Jungle",
+                "Temple of the Art",
+                "Sandcave",
+                "The Tower"
+            ]
         },
         {
             "id": "scavenger_leader",
@@ -254,7 +637,32 @@
             "name": "Toimari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Toimari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Toimari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "200"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "Underground Jungle",
+                "The Vault",
+                "Temple of the Art",
+                "Frozen Vault",
+                "Sandcave",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "alchemist",
@@ -262,7 +670,21 @@
             "name": "Puistokemisti",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Puistokemisti"
+            "wiki_url": "https://noita.wiki.gg/wiki/Puistokemisti",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Coal Pits",
+                "Fungal Caverns",
+                "Pyramid",
+                "Overgrown Cavern",
+                "The Tower"
+            ]
         },
         {
             "id": "sniper",
@@ -270,7 +692,23 @@
             "name": "Snipuhiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Snipuhiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Snipuhiisi",
+            "health": [
+                {
+                    "where": "Snowy Depths",
+                    "health": "45"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "155"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "The Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "shaman",
@@ -278,7 +716,19 @@
             "name": "M\u00e4rki\u00e4inen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4rki\u00e4inen"
+            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4rki\u00e4inen",
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines",
+                "Underground Jungle",
+                "Ancient Laboratory"
+            ]
         },
         {
             "id": "coward",
@@ -286,7 +736,20 @@
             "name": "Raukka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Raukka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Raukka",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base",
+                "Underground Jungle",
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "flamer",
@@ -294,7 +757,26 @@
             "name": "Liekkari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Liekkari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Liekkari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "50"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "100"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "The Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "icer",
@@ -302,7 +784,22 @@
             "name": "J\u00e4\u00e4hdytyslaite",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4\u00e4hdytyslaite"
+            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4\u00e4hdytyslaite",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "50"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "bigzombie",
@@ -310,7 +807,23 @@
             "name": "M\u00e4t\u00e4nev\u00e4 ruumis",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4nev\u00e4 ruumis"
+            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4nev\u00e4 ruumis",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "250"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "Fungal Caverns",
+                "The Tower"
+            ]
         },
         {
             "id": "bigzombietorso",
@@ -318,7 +831,14 @@
             "name": "M\u00e4t\u00e4nev\u00e4 kroppa",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4nev\u00e4 kroppa"
+            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4nev\u00e4 kroppa",
+            "health": [
+                {
+                    "where": null,
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "bigzombiehead",
@@ -326,7 +846,14 @@
             "name": "M\u00e4t\u00e4nev\u00e4 p\u00e4\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4nev\u00e4 p\u00e4\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4nev\u00e4 p\u00e4\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "100"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "slimeshooter_weak",
@@ -334,7 +861,16 @@
             "name": "Heikko limanuljaska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Heikko limanuljaska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Heikko limanuljaska",
+            "health": [
+                {
+                    "where": null,
+                    "health": "7.5"
+                }
+            ],
+            "spawn_locations": [
+                "Mines"
+            ]
         },
         {
             "id": "slimeshooter",
@@ -342,7 +878,20 @@
             "name": "Limanuljaska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Limanuljaska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Limanuljaska",
+            "health": [
+                {
+                    "where": null,
+                    "health": "18.75"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Coal Pits",
+                "Fungal Caverns",
+                "Snowy Depths",
+                "The Tower"
+            ]
         },
         {
             "id": "acidshooter_weak",
@@ -350,7 +899,16 @@
             "name": "Heikko happonuljaska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Heikko happonuljaska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Heikko happonuljaska",
+            "health": [
+                {
+                    "where": null,
+                    "health": "10"
+                }
+            ],
+            "spawn_locations": [
+                "Mines"
+            ]
         },
         {
             "id": "acidshooter",
@@ -358,7 +916,29 @@
             "name": "Happonuljaska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Happonuljaska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Happonuljaska",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "25"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "100"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Fungal Caverns",
+                "The Vault",
+                "Temple of the Art",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "lasershooter",
@@ -366,7 +946,23 @@
             "name": "Mulkkio",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Mulkkio"
+            "wiki_url": "https://noita.wiki.gg/wiki/Mulkkio",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "150"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "400"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "giantshooter_weak",
@@ -374,7 +970,16 @@
             "name": "Heikko \u00e4itinuljaska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Heikko \u00e4itinuljaska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Heikko \u00e4itinuljaska",
+            "health": [
+                {
+                    "where": null,
+                    "health": "50"
+                }
+            ],
+            "spawn_locations": [
+                "Mines"
+            ]
         },
         {
             "id": "giantshooter",
@@ -382,7 +987,18 @@
             "name": "\u00c4itinuljaska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/\u00c4itinuljaska"
+            "wiki_url": "https://noita.wiki.gg/wiki/\u00c4itinuljaska",
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Fungal Caverns",
+                "The Tower"
+            ]
         },
         {
             "id": "miniblob",
@@ -390,7 +1006,14 @@
             "name": "M\u00f6ykky",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/M\u00f6ykky"
+            "wiki_url": "https://noita.wiki.gg/wiki/M\u00f6ykky",
+            "health": [
+                {
+                    "where": null,
+                    "health": "8.75"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "blob",
@@ -398,7 +1021,24 @@
             "name": "Kiukkum\u00f6ykky",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kiukkum\u00f6ykky"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kiukkum\u00f6ykky",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "37.5"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "112.5"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Overgrown Cavern",
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "ant",
@@ -406,7 +1046,18 @@
             "name": "Murkku",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Murkku"
+            "wiki_url": "https://noita.wiki.gg/wiki/Murkku",
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Overgrown Cavern",
+                "The Tower"
+            ]
         },
         {
             "id": "rat",
@@ -414,7 +1065,22 @@
             "name": "Rotta",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Rotta"
+            "wiki_url": "https://noita.wiki.gg/wiki/Rotta",
+            "health": [
+                {
+                    "where": null,
+                    "health": "5"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "Fungal Caverns",
+                "Snowy Depths",
+                "Meat Realm",
+                "Forest",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "bat",
@@ -422,7 +1088,17 @@
             "name": "Lepakko",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Lepakko"
+            "wiki_url": "https://noita.wiki.gg/wiki/Lepakko",
+            "health": [
+                {
+                    "where": null,
+                    "health": "12.5"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "The Tower"
+            ]
         },
         {
             "id": "bigbat",
@@ -430,7 +1106,17 @@
             "name": "Suurlepakko",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Suurlepakko"
+            "wiki_url": "https://noita.wiki.gg/wiki/Suurlepakko",
+            "health": [
+                {
+                    "where": null,
+                    "health": "87.5"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "The Tower"
+            ]
         },
         {
             "id": "firebug",
@@ -438,7 +1124,17 @@
             "name": "Pikkutulik\u00e4rp\u00e4nen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pikkutulik\u00e4rp\u00e4nen"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pikkutulik\u00e4rp\u00e4nen",
+            "health": [
+                {
+                    "where": null,
+                    "health": "5"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "The Tower"
+            ]
         },
         {
             "id": "bigfirebug",
@@ -446,7 +1142,17 @@
             "name": "Suurtulik\u00e4rp\u00e4nen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Suurtulik\u00e4rp\u00e4nen"
+            "wiki_url": "https://noita.wiki.gg/wiki/Suurtulik\u00e4rp\u00e4nen",
+            "health": [
+                {
+                    "where": null,
+                    "health": "25"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "The Tower"
+            ]
         },
         {
             "id": "bloom",
@@ -454,7 +1160,21 @@
             "name": "Puska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Puska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Puska",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "200"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "The Tower"
+            ]
         },
         {
             "id": "shooterflower",
@@ -462,7 +1182,17 @@
             "name": "Plasmakukka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Plasmakukka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Plasmakukka",
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "The Tower"
+            ]
         },
         {
             "id": "fly",
@@ -470,7 +1200,18 @@
             "name": "Amppari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Amppari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Amppari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "37.5"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "Fungal Caverns",
+                "The Tower"
+            ]
         },
         {
             "id": "frog",
@@ -478,7 +1219,18 @@
             "name": "Konna",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Konna"
+            "wiki_url": "https://noita.wiki.gg/wiki/Konna",
+            "health": [
+                {
+                    "where": null,
+                    "health": "7.5"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Fungal Caverns",
+                "The Tower"
+            ]
         },
         {
             "id": "frog_big",
@@ -486,7 +1238,19 @@
             "name": "J\u00e4ttikonna",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4ttikonna"
+            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4ttikonna",
+            "health": [
+                {
+                    "where": null,
+                    "health": "50"
+                }
+            ],
+            "spawn_locations": [
+                "Collapsed Mines",
+                "Fungal Caverns",
+                "Overgrown Cavern",
+                "The Tower"
+            ]
         },
         {
             "id": "fungus",
@@ -494,7 +1258,25 @@
             "name": "Laahustussieni",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Laahustussieni"
+            "wiki_url": "https://noita.wiki.gg/wiki/Laahustussieni",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "65"
+                },
+                {
+                    "where": "Underground Jungle",
+                    "health": "130"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Fungal Caverns",
+                "Overgrown Cavern",
+                "Underground Jungle",
+                "Lukki Lair",
+                "The Tower"
+            ]
         },
         {
             "id": "fungus_big",
@@ -502,7 +1284,20 @@
             "name": "Nuijamalikka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Nuijamalikka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Nuijamalikka",
+            "health": [
+                {
+                    "where": null,
+                    "health": "190"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Overgrown Cavern",
+                "Mines",
+                "The Tower",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "fungus_giga",
@@ -510,7 +1305,17 @@
             "name": "Huhtasieni",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Huhtasieni"
+            "wiki_url": "https://noita.wiki.gg/wiki/Huhtasieni",
+            "health": [
+                {
+                    "where": null,
+                    "health": "415"
+                }
+            ],
+            "spawn_locations": [
+                "Overgrown Cavern",
+                "The Tower"
+            ]
         },
         {
             "id": "lurker",
@@ -518,7 +1323,16 @@
             "name": "Varjokupla",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Varjokupla"
+            "wiki_url": "https://noita.wiki.gg/wiki/Varjokupla",
+            "health": [
+                {
+                    "where": null,
+                    "health": "168.75"
+                }
+            ],
+            "spawn_locations": [
+                "Lukki Lair"
+            ]
         },
         {
             "id": "maggot",
@@ -526,7 +1340,24 @@
             "name": "Toukka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Toukka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Toukka",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "87.5"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "340"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "Fungal Caverns",
+                "The Vault",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "skullrat",
@@ -534,7 +1365,22 @@
             "name": "Kallorotta",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kallorotta"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kallorotta",
+            "health": [
+                {
+                    "where": "Pyramid",
+                    "health": "92.5"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "330"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "skullfly",
@@ -542,7 +1388,23 @@
             "name": "Kallok\u00e4rp\u00e4nen",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kallok\u00e4rp\u00e4nen"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kallok\u00e4rp\u00e4nen",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "105"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "360"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid",
+                "Temple of the Art",
+                "Lukki Lair",
+                "The Tower"
+            ]
         },
         {
             "id": "tentacler_small",
@@ -550,7 +1412,23 @@
             "name": "Pikkuturso",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pikkuturso"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pikkuturso",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "18.75"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "113"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "The Vault",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "tentacler",
@@ -558,7 +1436,27 @@
             "name": "Turso",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Turso"
+            "wiki_url": "https://noita.wiki.gg/wiki/Turso",
+            "health": [
+                {
+                    "where": "Fungal Caverns",
+                    "health": "125"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "375"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "425"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "The Vault",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "ghoul",
@@ -566,7 +1464,16 @@
             "name": "Sylkyri",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Sylkyri"
+            "wiki_url": "https://noita.wiki.gg/wiki/Sylkyri",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "The Tower"
+            ]
         },
         {
             "id": "giant",
@@ -574,7 +1481,17 @@
             "name": "Hiidenkivi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hiidenkivi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hiidenkivi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "The Tower"
+            ]
         },
         {
             "id": "pebble_physics",
@@ -582,7 +1499,14 @@
             "name": "Lohkare",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Lohkare"
+            "wiki_url": "https://noita.wiki.gg/wiki/Lohkare",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2.5"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "longleg",
@@ -590,7 +1514,19 @@
             "name": "H\u00e4mis",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4mis"
+            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4mis",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2.75"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Pyramid",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "lukki_tiny",
@@ -598,7 +1534,17 @@
             "name": "Pikkuh\u00e4m\u00e4h\u00e4kki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pikkuh\u00e4m\u00e4h\u00e4kki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pikkuh\u00e4m\u00e4h\u00e4kki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "87.5"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "lukki",
@@ -606,7 +1552,17 @@
             "name": "H\u00e4m\u00e4h\u00e4kki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4m\u00e4h\u00e4kki"
+            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4m\u00e4h\u00e4kki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "162.5"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "lukki_longleg",
@@ -614,7 +1570,16 @@
             "name": "Lukki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Lukki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Lukki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "200"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle"
+            ]
         },
         {
             "id": "lukki_creepy_long",
@@ -622,7 +1587,16 @@
             "name": "Kasvoton Lukki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kasvoton Lukki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kasvoton Lukki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": [
+                "Lukki Lair"
+            ]
         },
         {
             "id": "lukki_dark",
@@ -630,7 +1604,16 @@
             "name": "Kammolukki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kammolukki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kammolukki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "600"
+                }
+            ],
+            "spawn_locations": [
+                "Lukki Lair"
+            ]
         },
         {
             "id": "worm_tiny",
@@ -638,7 +1621,16 @@
             "name": "Pikkumato",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pikkumato"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pikkumato",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths"
+            ]
         },
         {
             "id": "worm",
@@ -646,7 +1638,25 @@
             "name": "Mato",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Mato"
+            "wiki_url": "https://noita.wiki.gg/wiki/Mato",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "500"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "3000"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines",
+                "Snowy Depths",
+                "Underground Jungle",
+                "Temple of the Art",
+                "Meat Realm"
+            ]
         },
         {
             "id": "worm_big",
@@ -654,7 +1664,18 @@
             "name": "J\u00e4ttimato",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4ttimato"
+            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4ttimato",
+            "health": [
+                {
+                    "where": null,
+                    "health": "3500"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Underground Jungle",
+                "Meat Realm"
+            ]
         },
         {
             "id": "worm_skull",
@@ -662,7 +1683,17 @@
             "name": "Kalmamato",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kalmamato"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kalmamato",
+            "health": [
+                {
+                    "where": null,
+                    "health": "3750"
+                }
+            ],
+            "spawn_locations": [
+                "Temple of the Art",
+                "The Work (Sky)"
+            ]
         },
         {
             "id": "worm_end",
@@ -670,7 +1701,16 @@
             "name": "Helvetinmato",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Helvetinmato"
+            "wiki_url": "https://noita.wiki.gg/wiki/Helvetinmato",
+            "health": [
+                {
+                    "where": null,
+                    "health": "6250"
+                }
+            ],
+            "spawn_locations": [
+                "The Work (Hell)"
+            ]
         },
         {
             "id": "drone_physics",
@@ -678,7 +1718,27 @@
             "name": "Lennokki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Lennokki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Lennokki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "10"
+                },
+                {
+                    "where": null,
+                    "health": "40"
+                },
+                {
+                    "where": null,
+                    "health": "90"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "drone_lasership",
@@ -686,7 +1746,19 @@
             "name": "J\u00e4ttilaser-lennokki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4ttilaser-lennokki"
+            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4ttilaser-lennokki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base",
+                "The Vault",
+                "Frozen Vault",
+                "Power Plant"
+            ]
         },
         {
             "id": "drone_shield",
@@ -694,7 +1766,19 @@
             "name": "Turvalennokki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Turvalennokki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Turvalennokki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "210"
+                }
+            ],
+            "spawn_locations": [
+                "Frozen Vault",
+                "The Tower",
+                "Power Plant",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "basebot_sentry",
@@ -702,7 +1786,16 @@
             "name": "Tarkkailija",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Tarkkailija"
+            "wiki_url": "https://noita.wiki.gg/wiki/Tarkkailija",
+            "health": [
+                {
+                    "where": null,
+                    "health": "362.5"
+                }
+            ],
+            "spawn_locations": [
+                "Power Plant"
+            ]
         },
         {
             "id": "basebot_hidden",
@@ -710,7 +1803,16 @@
             "name": "Vakoilija",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Vakoilija"
+            "wiki_url": "https://noita.wiki.gg/wiki/Vakoilija",
+            "health": [
+                {
+                    "where": null,
+                    "health": "362.5"
+                }
+            ],
+            "spawn_locations": [
+                "Power Plant"
+            ]
         },
         {
             "id": "basebot_neutralizer",
@@ -718,7 +1820,16 @@
             "name": "Pys\u00e4ytt\u00e4j\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pys\u00e4ytt\u00e4j\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pys\u00e4ytt\u00e4j\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "362.5"
+                }
+            ],
+            "spawn_locations": [
+                "Power Plant"
+            ]
         },
         {
             "id": "basebot_soldier",
@@ -726,7 +1837,16 @@
             "name": "Teloittaja",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Teloittaja"
+            "wiki_url": "https://noita.wiki.gg/wiki/Teloittaja",
+            "health": [
+                {
+                    "where": null,
+                    "health": "512.5"
+                }
+            ],
+            "spawn_locations": [
+                "Power Plant"
+            ]
         },
         {
             "id": "healerdrone_physics",
@@ -734,7 +1854,23 @@
             "name": "Korjauslennokki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Korjauslennokki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Korjauslennokki",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "13.75"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "18.75"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "Power Plant",
+                "The Tower"
+            ]
         },
         {
             "id": "roboguard",
@@ -742,7 +1878,23 @@
             "name": "Robottikytt\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Robottikytt\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Robottikytt\u00e4",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "125"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "325"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "roboguard_big",
@@ -750,7 +1902,16 @@
             "name": "",
             "description": null,
             "background_path": null,
-            "wiki_url": null
+            "wiki_url": null,
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Power Plant"
+            ]
         },
         {
             "id": "assassin",
@@ -758,7 +1919,23 @@
             "name": "Salamurhaajarobotti",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Salamurhaajarobotti"
+            "wiki_url": "https://noita.wiki.gg/wiki/Salamurhaajarobotti",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "200"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "450"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "Fungal Caverns",
+                "The Tower"
+            ]
         },
         {
             "id": "spearbot",
@@ -766,7 +1943,25 @@
             "name": "Peitsivartija",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Peitsivartija"
+            "wiki_url": "https://noita.wiki.gg/wiki/Peitsivartija",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "225"
+                },
+                {
+                    "where": "The Work (Sky)",
+                    "health": "1250"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "The Vault",
+                "Frozen Vault",
+                "Cloudscape",
+                "The Work (Sky)",
+                "The Tower"
+            ]
         },
         {
             "id": "tank",
@@ -774,7 +1969,26 @@
             "name": "KK-Tankki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/KK-Tankki"
+            "wiki_url": "https://noita.wiki.gg/wiki/KK-Tankki",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "112.5"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "337.5"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "The Vault",
+                "Frozen Vault",
+                "Desert Chasm",
+                "Snowy Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "tank_rocket",
@@ -782,7 +1996,25 @@
             "name": "IT-Tankki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/IT-Tankki"
+            "wiki_url": "https://noita.wiki.gg/wiki/IT-Tankki",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "125"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "375"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "Sandcave",
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "tank_super",
@@ -790,7 +2022,26 @@
             "name": "Laser-tankki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Laser-tankki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Laser-tankki",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "237.5"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "637.5"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Hiisi Base",
+                "The Vault",
+                "Frozen Vault",
+                "Power Plant",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "turret_left",
@@ -798,7 +2049,24 @@
             "name": "Torjuntalaite",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Torjuntalaite"
+            "wiki_url": "https://noita.wiki.gg/wiki/Torjuntalaite",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "75"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "225"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base",
+                "The Vault",
+                "Frozen Vault",
+                "Power Plant",
+                "The Tower"
+            ]
         },
         {
             "id": "turret_right",
@@ -806,7 +2074,24 @@
             "name": "Torjuntalaite",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Torjuntalaite"
+            "wiki_url": "https://noita.wiki.gg/wiki/Torjuntalaite",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "75"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "225"
+                }
+            ],
+            "spawn_locations": [
+                "Hiisi Base",
+                "The Vault",
+                "Frozen Vault",
+                "Power Plant",
+                "The Tower"
+            ]
         },
         {
             "id": "monk",
@@ -814,7 +2099,19 @@
             "name": "Munkki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Munkki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Munkki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "175"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Underground Jungle",
+                "The Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "missilecrab",
@@ -822,7 +2119,22 @@
             "name": "Hein\u00e4sirkka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hein\u00e4sirkka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hein\u00e4sirkka",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "187.5"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "562.5"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "necrobot",
@@ -830,7 +2142,19 @@
             "name": "Tuonelankone",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Tuonelankone"
+            "wiki_url": "https://noita.wiki.gg/wiki/Tuonelankone",
+            "health": [
+                {
+                    "where": null,
+                    "health": "400"
+                }
+            ],
+            "spawn_locations": [
+                "Frozen Vault",
+                "The Tower",
+                "Power Plant",
+                "Meat Realm"
+            ]
         },
         {
             "id": "necrobot_super",
@@ -838,7 +2162,18 @@
             "name": "Marraskone",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Marraskone"
+            "wiki_url": "https://noita.wiki.gg/wiki/Marraskone",
+            "health": [
+                {
+                    "where": null,
+                    "health": "700"
+                }
+            ],
+            "spawn_locations": [
+                "Frozen Vault",
+                "Power Plant",
+                "Meat Realm"
+            ]
         },
         {
             "id": "fireskull",
@@ -846,7 +2181,20 @@
             "name": "Liekki\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Liekki\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/Liekki\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "35"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines",
+                "Coal Pits",
+                "Desert",
+                "The Tower"
+            ]
         },
         {
             "id": "iceskull",
@@ -854,7 +2202,19 @@
             "name": "J\u00e4\u00e4ti\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4\u00e4ti\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/J\u00e4\u00e4ti\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "37.5"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Snowy Chasm",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "thunderskull",
@@ -862,7 +2222,24 @@
             "name": "S\u00e4hki\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/S\u00e4hki\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/S\u00e4hki\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "90"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid",
+                "Snowy Depths",
+                "Underground Jungle",
+                "The Vault",
+                "Frozen Vault",
+                "Snowy Chasm",
+                "The Work (Hell)",
+                "The Work (Sky)",
+                "The Tower"
+            ]
         },
         {
             "id": "firemage_weak",
@@ -870,7 +2247,19 @@
             "name": "Stendari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Stendari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Stendari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "80"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines",
+                "Desert Chasm",
+                "Desert"
+            ]
         },
         {
             "id": "firemage",
@@ -878,7 +2267,24 @@
             "name": "Eldari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Eldari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Eldari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "250"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "380"
+                }
+            ],
+            "spawn_locations": [
+                "The Vault",
+                "Wizards' Den",
+                "Frozen Vault",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "icemage",
@@ -886,7 +2292,21 @@
             "name": "Pakkasukko",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pakkasukko"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pakkasukko",
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Depths",
+                "Frozen Vault",
+                "Wizards' Den",
+                "Snowy Chasm",
+                "Snowy Wasteland",
+                "The Tower"
+            ]
         },
         {
             "id": "thundermage",
@@ -894,7 +2314,29 @@
             "name": "Ukko",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Ukko"
+            "wiki_url": "https://noita.wiki.gg/wiki/Ukko",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "125"
+                },
+                {
+                    "where": "The Vault",
+                    "health": "375"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Fungal Caverns",
+                "Snowy Depths",
+                "The Vault",
+                "Frozen Vault",
+                "Wizards' Den",
+                "Cloudscape",
+                "Snowy Chasm",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "thundermage_big",
@@ -902,7 +2344,21 @@
             "name": "Suur-Ukko",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Suur-Ukko"
+            "wiki_url": "https://noita.wiki.gg/wiki/Suur-Ukko",
+            "health": [
+                {
+                    "where": null,
+                    "health": "500"
+                }
+            ],
+            "spawn_locations": [
+                "Cloudscape",
+                "The Work (Sky)",
+                "Pyramid",
+                "Frozen Vault",
+                "Snowy Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "barfer",
@@ -910,7 +2366,22 @@
             "name": "Turvonnu velho",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Turvonnu velho"
+            "wiki_url": "https://noita.wiki.gg/wiki/Turvonnu velho",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "350"
+                }
+            ],
+            "spawn_locations": [
+                "Temple of the Art",
+                "Wizards' Den",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_dark",
@@ -918,7 +2389,27 @@
             "name": "Sokaisunmestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Sokaisunmestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Sokaisunmestari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "350"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Snowy Depths",
+                "The Vault",
+                "Temple of the Art",
+                "Wizards' Den",
+                "Desert Chasm",
+                "The Tower",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "wizard_tele",
@@ -926,7 +2417,27 @@
             "name": "Siirt\u00e4j\u00e4mestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Siirt\u00e4j\u00e4mestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Siirt\u00e4j\u00e4mestari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "350"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Snowy Depths",
+                "Temple of the Art",
+                "Wizards' Den",
+                "The Work (Sky)",
+                "Cloudscape",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_poly",
@@ -934,7 +2445,23 @@
             "name": "Muodonmuutosmestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Muodonmuutosmestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Muodonmuutosmestari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "100"
+                },
+                {
+                    "where": "Temple Of The Art",
+                    "health": "350"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Temple of the Art",
+                "Wizards' Den",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_swapper",
@@ -942,7 +2469,21 @@
             "name": "Vaihdosmestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Vaihdosmestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Vaihdosmestari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "100"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Snowy Depths",
+                "Temple of the Art",
+                "Wizards' Den",
+                "Cloudscape",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_neutral",
@@ -950,7 +2491,29 @@
             "name": "Maadoittajamestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Maadoittajamestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Maadoittajamestari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "125"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "350"
+                }
+            ],
+            "spawn_locations": [
+                "Ancient Laboratory",
+                "Fungal Caverns",
+                "Snowy Depths",
+                "Magical Temple",
+                "The Vault",
+                "Temple of the Art",
+                "Pyramid",
+                "Wizards' Den",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_returner",
@@ -958,7 +2521,25 @@
             "name": "Palauttajamestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Palauttajamestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Palauttajamestari",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "175"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "475"
+                }
+            ],
+            "spawn_locations": [
+                "Ancient Laboratory",
+                "Magical Temple",
+                "Temple of the Art",
+                "Wizards' Den",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_hearty",
@@ -966,7 +2547,25 @@
             "name": "Haavoittajamestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Haavoittajamestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Haavoittajamestari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Underground Jungle",
+                "Magical Temple",
+                "The Vault",
+                "Temple of the Art",
+                "The Tower",
+                "Pyramid",
+                "Frozen Vault",
+                "Wizards' Den",
+                "Meat Realm",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "wizard_homing",
@@ -974,7 +2573,18 @@
             "name": "Kohdennusmestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kohdennusmestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kohdennusmestari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Wizards' Den",
+                "Lukki Lair",
+                "The Tower"
+            ]
         },
         {
             "id": "wizard_weaken",
@@ -982,7 +2592,22 @@
             "name": "Turvattomuusmestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Turvattomuusmestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Turvattomuusmestari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Desert Chasm",
+                "The Tower",
+                "Pyramid",
+                "Frozen Vault",
+                "Cloudscape",
+                "Wizards' Den",
+                "Lukki Lair"
+            ]
         },
         {
             "id": "wizard_twitchy",
@@ -990,7 +2615,24 @@
             "name": "S\u00e4tkymestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/S\u00e4tkymestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/S\u00e4tkymestari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "125"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Underground Jungle",
+                "The Vault",
+                "Temple of the Art",
+                "Lukki Lair",
+                "Pyramid",
+                "Wizards' Den",
+                "Frozen Vault",
+                "The Tower"
+            ]
         },
         {
             "id": "enlightened_alchemist",
@@ -998,7 +2640,24 @@
             "name": "Valaistunut alkemisti",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Valaistunut alkemisti"
+            "wiki_url": "https://noita.wiki.gg/wiki/Valaistunut alkemisti",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "200"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "600"
+                }
+            ],
+            "spawn_locations": [
+                "Ancient Laboratory",
+                "Magical Temple",
+                "Temple of the Art",
+                "Desert Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "failed_alchemist",
@@ -1006,7 +2665,21 @@
             "name": "Kadotettu alkemisti",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kadotettu alkemisti"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kadotettu alkemisti",
+            "health": [
+                {
+                    "where": null,
+                    "health": "200"
+                }
+            ],
+            "spawn_locations": [
+                "Ancient Laboratory",
+                "Magical Temple",
+                "Temple of the Art",
+                "Wizards' Den",
+                "Meat Realm",
+                "The Tower"
+            ]
         },
         {
             "id": "failed_alchemist_b",
@@ -1014,7 +2687,18 @@
             "name": "Ep\u00e4alkemisti",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Ep\u00e4alkemisti"
+            "wiki_url": "https://noita.wiki.gg/wiki/Ep\u00e4alkemisti",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Ancient Laboratory",
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "wraith",
@@ -1022,7 +2706,20 @@
             "name": "Hyypi\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hyypi\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hyypi\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "368.75"
+                }
+            ],
+            "spawn_locations": [
+                "Temple of the Art",
+                "The Work (Hell)",
+                "The Work (Sky)",
+                "Cloudscape",
+                "The Tower"
+            ]
         },
         {
             "id": "wraith_storm",
@@ -1030,7 +2727,18 @@
             "name": "Ukkoshyypi\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Ukkoshyypi\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/Ukkoshyypi\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "468.75"
+                }
+            ],
+            "spawn_locations": [
+                "Cloudscape",
+                "The Work (Sky)",
+                "The Tower"
+            ]
         },
         {
             "id": "wraith_glowing",
@@ -1038,7 +2746,21 @@
             "name": "Hohtava hyypi\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hohtava hyypi\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hohtava hyypi\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "368.75"
+                }
+            ],
+            "spawn_locations": [
+                "Magical Temple",
+                "Temple of the Art",
+                "Cloudscape",
+                "The Work (Hell)",
+                "The Work (Sky)",
+                "The Tower"
+            ]
         },
         {
             "id": "statue",
@@ -1046,7 +2768,17 @@
             "name": "Patsas",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Patsas"
+            "wiki_url": "https://noita.wiki.gg/wiki/Patsas",
+            "health": [
+                {
+                    "where": null,
+                    "health": "175"
+                }
+            ],
+            "spawn_locations": [
+                "Ancient Laboratory",
+                "The Tower"
+            ]
         },
         {
             "id": "statue_physics",
@@ -1054,7 +2786,17 @@
             "name": "Hohtonaamio",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hohtonaamio"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hohtonaamio",
+            "health": [
+                {
+                    "where": null,
+                    "health": "150"
+                }
+            ],
+            "spawn_locations": [
+                "Magical Temple",
+                "The Tower"
+            ]
         },
         {
             "id": "snowcrystal",
@@ -1062,7 +2804,17 @@
             "name": "Haamukivi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Haamukivi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Haamukivi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "500"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "hpcrystal",
@@ -1070,7 +2822,19 @@
             "name": "Elvytyskristalli",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Elvytyskristalli"
+            "wiki_url": "https://noita.wiki.gg/wiki/Elvytyskristalli",
+            "health": [
+                {
+                    "where": null,
+                    "health": "500"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Chasm",
+                "Desert Chasm",
+                "Meat Realm",
+                "The Tower"
+            ]
         },
         {
             "id": "ghost",
@@ -1078,7 +2842,18 @@
             "name": "Houre",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Houre"
+            "wiki_url": "https://noita.wiki.gg/wiki/Houre",
+            "health": [
+                {
+                    "where": null,
+                    "health": "500"
+                }
+            ],
+            "spawn_locations": [
+                "Temple of the Art",
+                "Wizards' Den",
+                "Snowy Chasm"
+            ]
         },
         {
             "id": "wand_ghost",
@@ -1086,7 +2861,16 @@
             "name": "Taikasauva",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Taikasauva"
+            "wiki_url": "https://noita.wiki.gg/wiki/Taikasauva",
+            "health": [
+                {
+                    "where": null,
+                    "health": "37.5"
+                }
+            ],
+            "spawn_locations": [
+                "Magical Temple"
+            ]
         },
         {
             "id": "ethereal_being",
@@ -1094,7 +2878,17 @@
             "name": "Olematon",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Olematon"
+            "wiki_url": "https://noita.wiki.gg/wiki/Olematon",
+            "health": [
+                {
+                    "where": null,
+                    "health": "387.5"
+                }
+            ],
+            "spawn_locations": [
+                "Snowy Chasm",
+                "Pyramid"
+            ]
         },
         {
             "id": "playerghost",
@@ -1102,7 +2896,32 @@
             "name": "Kummitus",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kummitus"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kummitus",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "250"
+                },
+                {
+                    "where": "Max",
+                    "health": "1250"
+                }
+            ],
+            "spawn_locations": [
+                "Mines",
+                "Collapsed Mines",
+                "Coal Pits",
+                "Fungal Caverns",
+                "Snowy Depths",
+                "Underground Jungle",
+                "The Vault",
+                "Temple of the Art",
+                "Frozen Vault",
+                "Lukki Lair",
+                "Wizards' Den",
+                "Overgrown Cavern",
+                "Power Plant"
+            ]
         },
         {
             "id": "phantom_a",
@@ -1110,7 +2929,24 @@
             "name": "Spiraalikalma",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Spiraalikalma"
+            "wiki_url": "https://noita.wiki.gg/wiki/Spiraalikalma",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "75"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid",
+                "Magical Temple",
+                "Temple of the Art",
+                "Snowy Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "phantom_b",
@@ -1118,7 +2954,24 @@
             "name": "Kiukkukalma",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kiukkukalma"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kiukkukalma",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "75"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "300"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid",
+                "Magical Temple",
+                "Temple of the Art",
+                "Snowy Chasm",
+                "The Tower"
+            ]
         },
         {
             "id": "confusespirit",
@@ -1126,7 +2979,18 @@
             "name": "Utu-Aave",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Utu-Aave"
+            "wiki_url": "https://noita.wiki.gg/wiki/Utu-Aave",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Fungal Caverns",
+                "Overgrown Cavern",
+                "Pyramid"
+            ]
         },
         {
             "id": "berserkspirit",
@@ -1134,7 +2998,16 @@
             "name": "Viha-Aave",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Viha-Aave"
+            "wiki_url": "https://noita.wiki.gg/wiki/Viha-Aave",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid"
+            ]
         },
         {
             "id": "weakspirit",
@@ -1142,7 +3015,16 @@
             "name": "Kaamo-Aave",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kaamo-Aave"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kaamo-Aave",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid"
+            ]
         },
         {
             "id": "slimespirit",
@@ -1150,7 +3032,18 @@
             "name": "Neva-Aave",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Neva-Aave"
+            "wiki_url": "https://noita.wiki.gg/wiki/Neva-Aave",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Coal Pits",
+                "Fungal Caverns",
+                "Meat Realm"
+            ]
         },
         {
             "id": "necromancer",
@@ -1158,7 +3051,28 @@
             "name": "Hahmonvaihtaja",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hahmonvaihtaja"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hahmonvaihtaja",
+            "health": [
+                {
+                    "where": "Snowy Depths",
+                    "health": "125"
+                },
+                {
+                    "where": "Magical Temple",
+                    "health": "125"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "425"
+                }
+            ],
+            "spawn_locations": [
+                "Magical Temple",
+                "Temple of the Art",
+                "Snowy Depths",
+                "Meat Realm",
+                "The Tower"
+            ]
         },
         {
             "id": "gazer",
@@ -1166,7 +3080,21 @@
             "name": "Helvetinkatse",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Helvetinkatse"
+            "wiki_url": "https://noita.wiki.gg/wiki/Helvetinkatse",
+            "health": [
+                {
+                    "where": "Floating Island",
+                    "health": "150"
+                },
+                {
+                    "where": "The Work (Hell)",
+                    "health": "1500"
+                }
+            ],
+            "spawn_locations": [
+                "The Work (Hell)",
+                "The Tower"
+            ]
         },
         {
             "id": "skygazer",
@@ -1174,7 +3102,20 @@
             "name": "Taivaankatse",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Taivaankatse"
+            "wiki_url": "https://noita.wiki.gg/wiki/Taivaankatse",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "250"
+                },
+                {
+                    "where": "The Work (Sky)",
+                    "health": "1500"
+                }
+            ],
+            "spawn_locations": [
+                "The Work (Sky)"
+            ]
         },
         {
             "id": "spitmonster",
@@ -1182,7 +3123,17 @@
             "name": "Helvetin sylkij\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Helvetin sylkij\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Helvetin sylkij\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1500"
+                }
+            ],
+            "spawn_locations": [
+                "The Work (Hell)",
+                "The Tower"
+            ]
         },
         {
             "id": "crystal_physics",
@@ -1190,7 +3141,21 @@
             "name": "Kirottu kristalli",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kirottu kristalli"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kirottu kristalli",
+            "health": [
+                {
+                    "where": "Normal",
+                    "health": "200"
+                },
+                {
+                    "where": "Temple of the Art",
+                    "health": "600"
+                }
+            ],
+            "spawn_locations": [
+                "Temple of the Art",
+                "The Tower"
+            ]
         },
         {
             "id": "bloodcrystal_physics",
@@ -1198,7 +3163,18 @@
             "name": "Verikristalli",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Verikristalli"
+            "wiki_url": "https://noita.wiki.gg/wiki/Verikristalli",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1000"
+                }
+            ],
+            "spawn_locations": [
+                "The Work (Hell)",
+                "Meat Realm",
+                "The Tower"
+            ]
         },
         {
             "id": "skycrystal_physics",
@@ -1206,7 +3182,22 @@
             "name": "Taivaskristalli",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Taivaskristalli"
+            "wiki_url": "https://noita.wiki.gg/wiki/Taivaskristalli",
+            "health": [
+                {
+                    "where": "Cloudscape",
+                    "health": "400"
+                },
+                {
+                    "where": "The Work (Sky)",
+                    "health": "1500"
+                }
+            ],
+            "spawn_locations": [
+                "The Tower",
+                "Cloudscape",
+                "The Work (Sky)"
+            ]
         },
         {
             "id": "chest_mimic",
@@ -1214,7 +3205,14 @@
             "name": "Matkija",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Matkija"
+            "wiki_url": "https://noita.wiki.gg/wiki/Matkija",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "chest_leggy",
@@ -1222,7 +3220,14 @@
             "name": "Jalkamatkatavara",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Jalkamatkatavara"
+            "wiki_url": "https://noita.wiki.gg/wiki/Jalkamatkatavara",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "miner_hell",
@@ -1230,7 +3235,16 @@
             "name": "Hornantappurahiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hornantappurahiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hornantappurahiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Meat Realm"
+            ]
         },
         {
             "id": "shotgunner_hell",
@@ -1238,7 +3252,16 @@
             "name": "Hornahiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hornahiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hornahiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "72.5"
+                }
+            ],
+            "spawn_locations": [
+                "Meat Realm"
+            ]
         },
         {
             "id": "sniper_hell",
@@ -1246,7 +3269,16 @@
             "name": "Hornasnipuhiisi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Hornasnipuhiisi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Hornasnipuhiisi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "120"
+                }
+            ],
+            "spawn_locations": [
+                "Meat Realm"
+            ]
         },
         {
             "id": "dark_alchemist",
@@ -1254,7 +3286,16 @@
             "name": "Pahan muisto",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pahan muisto"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pahan muisto",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": [
+                "Treasure Chest"
+            ]
         },
         {
             "id": "shaman_wind",
@@ -1262,7 +3303,14 @@
             "name": "Valhe",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Valhe"
+            "wiki_url": "https://noita.wiki.gg/wiki/Valhe",
+            "health": [
+                {
+                    "where": null,
+                    "health": "75"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "necromancer_shop",
@@ -1270,7 +3318,17 @@
             "name": "Stevari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Stevari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Stevari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "600"
+                }
+            ],
+            "spawn_locations": [
+                "Holy Mountain",
+                "The Tower"
+            ]
         },
         {
             "id": "necromancer_super",
@@ -1278,7 +3336,17 @@
             "name": "Skoude",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Skoude"
+            "wiki_url": "https://noita.wiki.gg/wiki/Skoude",
+            "health": [
+                {
+                    "where": null,
+                    "health": "900"
+                }
+            ],
+            "spawn_locations": [
+                "Holy Mountain",
+                "The Tower"
+            ]
         },
         {
             "id": "boss_dragon",
@@ -1286,7 +3354,16 @@
             "name": "Suomuhauki",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Suomuhauki"
+            "wiki_url": "https://noita.wiki.gg/wiki/Suomuhauki",
+            "health": [
+                {
+                    "where": null,
+                    "health": "3000"
+                }
+            ],
+            "spawn_locations": [
+                "Dragoncave"
+            ]
         },
         {
             "id": "boss_limbs",
@@ -1294,7 +3371,16 @@
             "name": "Kolmisilm\u00e4n koipi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n koipi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n koipi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "750"
+                }
+            ],
+            "spawn_locations": [
+                "Pyramid"
+            ]
         },
         {
             "id": "boss_meat",
@@ -1302,7 +3388,16 @@
             "name": "Kolmisilm\u00e4n syd\u00e4n",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n syd\u00e4n"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n syd\u00e4n",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1000"
+                }
+            ],
+            "spawn_locations": [
+                "Meat Realm"
+            ]
         },
         {
             "id": "boss_alchemist",
@@ -1310,7 +3405,16 @@
             "name": "Ylialkemisti",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Ylialkemisti"
+            "wiki_url": "https://noita.wiki.gg/wiki/Ylialkemisti",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1000"
+                }
+            ],
+            "spawn_locations": [
+                "Abandoned Alchemy Lab"
+            ]
         },
         {
             "id": "parallel_alchemist",
@@ -1318,7 +3422,16 @@
             "name": "Alkemistin Varjo",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Alkemistin Varjo"
+            "wiki_url": "https://noita.wiki.gg/wiki/Alkemistin Varjo",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1000"
+                }
+            ],
+            "spawn_locations": [
+                "Parallel Worlds"
+            ]
         },
         {
             "id": "boss_ghost",
@@ -1326,7 +3439,16 @@
             "name": "Unohdettu",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Unohdettu"
+            "wiki_url": "https://noita.wiki.gg/wiki/Unohdettu",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1012"
+                }
+            ],
+            "spawn_locations": [
+                "Forgotten Cave"
+            ]
         },
         {
             "id": "boss_ghost_polyp",
@@ -1334,7 +3456,16 @@
             "name": "H\u00e4ive",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4ive"
+            "wiki_url": "https://noita.wiki.gg/wiki/H\u00e4ive",
+            "health": [
+                {
+                    "where": null,
+                    "health": "37.5"
+                }
+            ],
+            "spawn_locations": [
+                "Forgotten Cave"
+            ]
         },
         {
             "id": "islandspirit",
@@ -1342,7 +3473,16 @@
             "name": "Tapion vasalli",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Tapion vasalli"
+            "wiki_url": "https://noita.wiki.gg/wiki/Tapion vasalli",
+            "health": [
+                {
+                    "where": null,
+                    "health": "500 + (animals killed + 1) \u00d7 100 (max 50000)"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "boss_pit",
@@ -1350,7 +3490,16 @@
             "name": "Sauvojen tuntija",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Sauvojen tuntija"
+            "wiki_url": "https://noita.wiki.gg/wiki/Sauvojen tuntija",
+            "health": [
+                {
+                    "where": null,
+                    "health": "800"
+                }
+            ],
+            "spawn_locations": [
+                "Lava Lake"
+            ]
         },
         {
             "id": "boss_robot",
@@ -1358,7 +3507,16 @@
             "name": "Kolmisilm\u00e4n silm\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n silm\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n silm\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1250"
+                }
+            ],
+            "spawn_locations": [
+                "Power Plant"
+            ]
         },
         {
             "id": "fish_giga",
@@ -1366,7 +3524,16 @@
             "name": "Syv\u00e4olento",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Syv\u00e4olento"
+            "wiki_url": "https://noita.wiki.gg/wiki/Syv\u00e4olento",
+            "health": [
+                {
+                    "where": null,
+                    "health": "7500"
+                }
+            ],
+            "spawn_locations": [
+                "Lake"
+            ]
         },
         {
             "id": "maggot_tiny",
@@ -1374,7 +3541,16 @@
             "name": "Limatoukka",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Limatoukka"
+            "wiki_url": "https://noita.wiki.gg/wiki/Limatoukka",
+            "health": [
+                {
+                    "where": null,
+                    "health": "6000"
+                }
+            ],
+            "spawn_locations": [
+                "Buried skull"
+            ]
         },
         {
             "id": "parallel_tentacles",
@@ -1382,7 +3558,16 @@
             "name": "Kolmisilm\u00e4n K\u00e4tyri",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n K\u00e4tyri"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4n K\u00e4tyri",
+            "health": [
+                {
+                    "where": null,
+                    "health": "800"
+                }
+            ],
+            "spawn_locations": [
+                "Parallel Worlds"
+            ]
         },
         {
             "id": "minipit",
@@ -1390,7 +3575,14 @@
             "name": "Pienk\u00e4tyri",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Pienk\u00e4tyri"
+            "wiki_url": "https://noita.wiki.gg/wiki/Pienk\u00e4tyri",
+            "health": [
+                {
+                    "where": null,
+                    "health": "400"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "gate_monster_a",
@@ -1398,7 +3590,14 @@
             "name": "Veska",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Veska"
+            "wiki_url": "https://noita.wiki.gg/wiki/Veska",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2000"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "gate_monster_b",
@@ -1406,7 +3605,14 @@
             "name": "Molari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Molari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Molari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2000"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "gate_monster_c",
@@ -1414,7 +3620,14 @@
             "name": "Mokke",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Mokke"
+            "wiki_url": "https://noita.wiki.gg/wiki/Mokke",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2000"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "gate_monster_d",
@@ -1422,7 +3635,14 @@
             "name": "Seula",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Seula"
+            "wiki_url": "https://noita.wiki.gg/wiki/Seula",
+            "health": [
+                {
+                    "where": null,
+                    "health": "2000"
+                }
+            ],
+            "spawn_locations": []
         },
         {
             "id": "boss_wizard",
@@ -1430,7 +3650,16 @@
             "name": "Mestarien mestari",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Mestarien mestari"
+            "wiki_url": "https://noita.wiki.gg/wiki/Mestarien mestari",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1500"
+                }
+            ],
+            "spawn_locations": [
+                "Throne Room"
+            ]
         },
         {
             "id": "boss_centipede",
@@ -1438,7 +3667,16 @@
             "name": "Kolmisilm\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kolmisilm\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "1211"
+                }
+            ],
+            "spawn_locations": [
+                "The Laboratory"
+            ]
         },
         {
             "id": "ultimate_killer",
@@ -1446,7 +3684,17 @@
             "name": "Kauhuhirvi\u00f6",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kauhuhirvi\u00f6"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kauhuhirvi\u00f6",
+            "health": [
+                {
+                    "where": null,
+                    "health": "87.5"
+                }
+            ],
+            "spawn_locations": [
+                "Frozen Vault",
+                "Friend Room"
+            ]
         },
         {
             "id": "friend",
@@ -1454,7 +3702,16 @@
             "name": "Toveri",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Toveri"
+            "wiki_url": "https://noita.wiki.gg/wiki/Toveri",
+            "health": [
+                {
+                    "where": null,
+                    "health": "762.5"
+                }
+            ],
+            "spawn_locations": [
+                "Friend Room"
+            ]
         },
         {
             "id": "boss_sky",
@@ -1462,7 +3719,16 @@
             "name": "Kivi",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Kivi"
+            "wiki_url": "https://noita.wiki.gg/wiki/Kivi",
+            "health": [
+                {
+                    "where": null,
+                    "health": "Min\u00e4's Max HP"
+                }
+            ],
+            "spawn_locations": [
+                "Kivi Temple"
+            ]
         },
         {
             "id": "meatmaggot",
@@ -1470,7 +3736,16 @@
             "name": "M\u00e4t\u00e4ry\u00f6mij\u00e4",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4ry\u00f6mij\u00e4"
+            "wiki_url": "https://noita.wiki.gg/wiki/M\u00e4t\u00e4ry\u00f6mij\u00e4",
+            "health": [
+                {
+                    "where": null,
+                    "health": "87.5"
+                }
+            ],
+            "spawn_locations": [
+                "Meat Realm"
+            ]
         },
         {
             "id": "mimic_potion",
@@ -1478,7 +3753,14 @@
             "name": "Henkev\u00e4 potu",
             "description": null,
             "background_path": null,
-            "wiki_url": "https://noita.wiki.gg/wiki/Henkev\u00e4 potu"
+            "wiki_url": "https://noita.wiki.gg/wiki/Henkev\u00e4 potu",
+            "health": [
+                {
+                    "where": null,
+                    "health": "25"
+                }
+            ],
+            "spawn_locations": []
         }
     ],
     "perks": [
