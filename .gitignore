@@ -31,3 +31,6 @@ yarn-error.log*
 /data
 # Python virtual environment
 /.venv
+
+# scratch files
+/.tmp

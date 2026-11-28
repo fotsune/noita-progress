@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 
-import Icon from "./Icon";
+import Icon, { formatHealth } from "./Icon";
 import IconTable from "./IconTable";
 
 const perk = {
@@ -10,6 +10,20 @@ const perk = {
   image_path: "img/longleg.png",
   background_path: null,
   wiki_url: "https://noita.wiki.gg/wiki/Critical_Hit_+",
+};
+
+const enemy = {
+  id: "zombie",
+  name: "Hurtta",
+  description: null,
+  image_path: "img/longleg.png",
+  background_path: null,
+  wiki_url: "https://noita.wiki.gg/wiki/Hurtta",
+  health: [
+    { where: "Normal", health: "100" },
+    { where: "The Vault", health: "250" },
+  ],
+  spawn_locations: ["Forest", "The Tower"],
 };
 
 afterEach(() => {
@@ -31,13 +45,36 @@ test("marks the perk instead of leaving the page in select mode", () => {
   const open = jest.spyOn(window, "open").mockImplementation(() => null);
   const onToggle = jest.fn();
 
-  render(
-    <Icon prefix="Perks" icon={perk} selectMode onToggle={onToggle} />
-  );
+  render(<Icon prefix="Perks" icon={perk} selectMode onToggle={onToggle} />);
   fireEvent.click(screen.getByAltText(perk.name));
 
   expect(onToggle).toHaveBeenCalledWith(perk.id);
   expect(open).not.toHaveBeenCalled();
+});
+
+test("formats enemy health, naming the biome whenever it differs", () => {
+  expect(formatHealth([{ where: null, health: "2.5" }])).toBe("2.5");
+  expect(formatHealth(enemy.health)).toBe("100 \u00b7 250 (The Vault)");
+  expect(formatHealth(undefined)).toBe("");
+});
+
+test("shows the health and the spawn locations of an enemy", () => {
+  render(<Icon prefix="Enemies" icon={enemy} />);
+  fireEvent.mouseEnter(screen.getByAltText(enemy.name));
+
+  const text = document.body.textContent;
+  expect(text).toContain("Health");
+  expect(text).toContain("100 \u00b7 250 (The Vault)");
+  expect(text).toContain("Spawns in");
+  expect(text).toContain("Forest, The Tower");
+});
+
+test("leaves health and locations out of the perk tooltip", () => {
+  render(<Icon prefix="Perks" icon={perk} />);
+  fireEvent.mouseEnter(screen.getByAltText(perk.name));
+
+  expect(document.body.textContent).not.toContain("Health");
+  expect(document.body.textContent).not.toContain("Spawns in");
 });
 
 test("hides uncollected perks while spoilers are off", () => {

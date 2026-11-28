@@ -58,6 +58,7 @@
 }
 
 .tooltip {
+  max-width: 420px;
   padding: 18px !important;
   color: var(--font-color);
   z-index: 100;
@@ -83,6 +84,19 @@
 .state {
   margin-bottom: 16px;
   color: var(--font-color);
+}
+
+/* Enemy health and spawn locations, taken from the wiki's enemy table. */
+.stat {
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  color: var(--font-color-muted);
+}
+
+.statLabel::after {
+  content: ": ";
 }
 
 .wiki {

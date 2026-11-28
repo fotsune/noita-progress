@@ -7,6 +7,15 @@ function loadImage(path) {
   return require(`../${path}`);
 }
 
+// Enemy health comes as one entry per biome it differs in; "Normal" is the default one.
+export function formatHealth(health) {
+  return (health || [])
+    .map(({ where, health: value }) =>
+      where && where !== "Normal" ? `${value} (${where})` : value
+    )
+    .join(" \u00b7 ");
+}
+
 export default function Icon({
   prefix,
   icon,
@@ -40,6 +49,8 @@ export default function Icon({
   };
 
   const id = `${prefix}-${icon.id}`;
+  const health = formatHealth(icon.health);
+  const locations = icon.spawn_locations || [];
 
   return (
     <>
@@ -76,6 +87,18 @@ export default function Icon({
             <div className={styles.name}>{icon.name || icon.id}</div>
             {icon.description ? (
               <div className={styles.description}>{icon.description}</div>
+            ) : null}
+            {health ? (
+              <div className={styles.stat}>
+                <span className={styles.statLabel}>Health</span>
+                {health}
+              </div>
+            ) : null}
+            {locations.length ? (
+              <div className={styles.stat}>
+                <span className={styles.statLabel}>Spawns in</span>
+                {locations.join(", ")}
+              </div>
             ) : null}
             {typeof collected === "boolean" ? (
               <div className={styles.state}>

@@ -39,6 +39,19 @@ and [scraper/enemies.py](scraper/enemies.py).
 
 After changing the code, re-generate the icons data with `python3 scraper/generate_icons_json.py`
 
+### Enemy health and spawn locations
+
+The tooltip of an enemy also shows its health and the places it spawns in. That data is not in the game
+files - it is scraped from the wiki page
+[Enemy Information Table](https://noita.wiki.gg/wiki/Enemy_Information_Table) and stored next to the icons
+in `src/icons.json` (as `health` and `spawn_locations`).
+
+It only touches the entries of `enemies`, so it can be re-run on its own:
+
+```sh
+python3 scraper/enemy_info.py
+```
+
 ### What to do when a new version of the game is released
 
 The scraper needs two things to generate all the icons:
