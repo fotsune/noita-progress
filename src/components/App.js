@@ -106,13 +106,13 @@ export default function App() {
     <div className={styles.container}>
       <div className={styles.filter}>
         <div className={styles.controls}>
+          {settings.stats ? <SaveStats stats={settings.stats} /> : null}
           <input
             placeholder="Search"
             id="filter"
             value={filter}
             onInput={(e) => setFilter(e.target.value.toLowerCase())}
           />
-          {settings.stats ? <SaveStats stats={settings.stats} /> : null}
           <Toggle
             label="Select"
             checked={settings.selectMode}

@@ -73,9 +73,8 @@
   align-items: center;
 }
 
-/* Search field with the totals of the save right after it, then the checkboxes
-   and the import control, on one row above the tables; a narrow screen lets them
-   wrap. */
+/* The totals of the save, then the search field, the checkboxes and the import
+   control, on one row above the tables; a narrow screen lets them wrap. */
 .controls {
   display: flex;
   flex-wrap: wrap;

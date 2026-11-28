@@ -142,7 +142,7 @@ test("imports the unlocks of a save file into the progress", async () => {
   ).not.toBeNull();
 });
 
-test("shows the totals of the last imported save next to the search field", () => {
+test("shows the totals of the last imported save left of the search field", () => {
   window.localStorage.setItem(
     STORAGE_KEY,
     JSON.stringify({
@@ -168,11 +168,11 @@ test("shows the totals of the last imported save next to the search field", () =
   expect(panel.textContent).toContain("41:55:40");
   expect(panel.textContent).toContain("192115");
   expect(panel.textContent).toContain("7721");
-  // The panel sits to the right of the search field, in the same row of the page.
+  // The panel sits to the left of the search field, in the same row of the page.
   const search = screen.getByPlaceholderText("Search");
   expect(panel.parentElement).toBe(search.parentElement);
   expect(
-    search.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
+    panel.compareDocumentPosition(search) & Node.DOCUMENT_POSITION_FOLLOWING
   ).toBeTruthy();
 });
 

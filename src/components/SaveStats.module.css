@@ -1,4 +1,4 @@
-/* The totals of the imported save, to the right of the search field. */
+/* The totals of the imported save, to the left of the search field. */
 .stats {
   display: flex;
   flex-wrap: wrap;
