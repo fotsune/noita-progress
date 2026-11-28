@@ -26,9 +26,10 @@ The file picker accepts several files at once, and two kinds are understood:
 
 Besides the unlocks, the stats file says what the run was like, and the site shows it right next to the control: the number of endings seen (wins), deaths, the best streak, the total playtime, the current HP and gold, kills and items collected - the best run is in the hint of a label. Counters are kept as high as any imported file said - counting only grows - and the totals of a run are replaced by the newest import, since they describe one state of the save.
 
-The red **Clear stats** button on the right forgets everything a save brought - the totals, the counters and the unlocked perks, spells and enemies - after the browser's own confirmation. The Select and Spoilers checkboxes stay as they are.
-
 The same counters show up in the tooltips: a spell says how often it was cast and an enemy how often it was killed.
+
+The red **Clear stats** button on the right forgets everything a save brought - the totals, the counters and the unlocked perks, spells and enemies.
+
 
 ### How to set up a dev environment
 
@@ -39,46 +40,19 @@ with `pip3 install -r requirements.txt`.
 
 All the links are generated based on translations scraped from the game files - `common.csv`.
 
-The actual code (and the template URLs) can be found
-in [scraper/perks.py](scraper/perks.py), [scraper/spells.py](scraper/spells.py),
-and [scraper/enemies.py](scraper/enemies.py).
+The actual code (and the template URLs) can be found in [scraper/perks.py](scraper/perks.py), [scraper/spells.py](scraper/spells.py), and [scraper/enemies.py](scraper/enemies.py).
 
 After changing the code, re-generate the icons data with `python3 scraper/generate_icons_json.py`
 
 ### Enemy health and spawn locations
 
-The tooltip of an enemy also shows its health and the places it spawns in. That data is not in the game
-files - it is scraped from the wiki page
-[Enemy Information Table](https://noita.wiki.gg/wiki/Enemy_Information_Table) and stored next to the icons
-in `src/icons.json` (as `health` and `spawn_locations`).
+The tooltip of an enemy also shows its health and the places it spawns in. That data is scraped from the wiki page [Enemy Information Table](https://noita.wiki.gg/wiki/Enemy_Information_Table) and stored next to the icons in `src/icons.json` (as `health` and `spawn_locations`).
 
-It only touches the entries of `enemies`, so it can be re-run on its own - and
-`scraper/generate_icons_json.py` runs it as its last step, so a full regeneration keeps the data:
+It only touches the entries of `enemies`, so it can be re-run on its own - and `scraper/generate_icons_json.py` runs it as its last step, so a full regeneration keeps the data:
 
 ```sh
 python3 scraper/enemy_info.py
 ```
-
-### Spell numbers
-
-The tooltip of a spell shows its numbers, each with the icon the game draws for it, in three groups
-separated by an empty line: the type, mana drain and uses; then the damage types, the radius and the
-speed; then the cast delay, recharge time, spread and initial speed. The wiki infobox lists a
-dozen more (gravity, mass, friction, bounces), and those are kept in the data but not shown - the list
-of what is shown is `STAT_GROUPS` in [src/components/Icon.js](src/components/Icon.js). None of that is
-in the game files: it is scraped from the infobox of the spell's own wiki page (the same
-[Spell Information Table](https://noita.wiki.gg/wiki/Spell_Information_Table) links to), so a spell
-that the table leaves out still gets its numbers. The label icons are downloaded into
-`src/img/spell_stats/` and the numbers are stored next to the icons in `src/icons.json` (as `stats`).
-
-A delay is shown in seconds when the wiki gives them, a range like `90-108` gets spaces around the dash,
-and blocks that are not a number of the spell (its price, the tiers it unlocks, where to find it) are
-skipped. The pages are cached in `.tmp/wiki-cache/`, so a re-run only fetches what changed:
-
-```sh
-python3 scraper/spell_info.py
-```
-
 
 ### What to do when a new version of the game is released
 
