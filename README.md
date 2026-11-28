@@ -9,8 +9,9 @@ corresponding wiki page - so it can act as a quick cheatsheet for finding a wiki
 
 Every perk, spell and enemy can be marked as collected, and the whole state lives in the browser - there
 is no backend. All of it is stored under a single `localStorage` key, `noita-progress:settings`, holding
-three independent lists of collected ids (`perks`, `spells`, `enemies`) and the state of the checkboxes
-below. Progress saved by older versions of the site is migrated automatically.
+three independent lists of collected ids (`perks`, `spells`, `enemies`), the state of the checkboxes
+below, and what an imported save counted (`counts` per spell and enemy, and the `stats` totals).
+Progress saved by older versions of the site is migrated automatically.
 
 Two checkboxes sit next to the search field:
 
@@ -41,6 +42,15 @@ The file picker accepts several files at once, and two kinds are understood:
   most complete import, and it is the only source of perks: unlike spells and enemies, the stats file
   does not track them.
 
+Besides the unlocks, the stats file says what the run was like, and the site shows it right next to the
+control: the number of endings seen (wins), deaths, the best streak, the total playtime, the current HP
+and gold, kills, items collected and places visited - the best run is in the hint of a label. Counters
+are kept as high as any imported file said - counting only grows - and the totals of a run are replaced
+by the newest import, since they describe one state of the save.
+
+The same counters show up in the tooltips: a spell says how often it was cast and an enemy how often it
+was killed.
+
 ### How to set up a dev environment
 
 It's pretty simple! You have to make sure you have `python3` installed, and then install the requirements
@@ -69,6 +79,24 @@ It only touches the entries of `enemies`, so it can be re-run on its own - and
 ```sh
 python3 scraper/enemy_info.py
 ```
+
+### Spell numbers
+
+The tooltip of a spell shows its numbers - the type, mana drain, uses, damage, explosion, radius,
+cast delay, recharge time, spread, speed and so on - each with the icon the game draws for it. None of
+that is in the game files: it is scraped from the infobox of the spell's own wiki page (the same
+[Spell Information Table](https://noita.wiki.gg/wiki/Spell_Information_Table) links to), so a spell
+that the table leaves out still gets its numbers. The label icons are downloaded into
+`src/img/spell_stats/` and the numbers are stored next to the icons in `src/icons.json` (as `stats`).
+
+A delay is shown in seconds when the wiki gives them, a range like `90-108` gets spaces around the dash,
+and blocks that are not a number of the spell (its price, the tiers it unlocks, where to find it) are
+skipped. The pages are cached in `.tmp/wiki-cache/`, so a re-run only fetches what changed:
+
+```sh
+python3 scraper/spell_info.py
+```
+
 
 ### What to do when a new version of the game is released
 
