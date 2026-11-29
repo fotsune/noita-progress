@@ -25,6 +25,13 @@ async function decrypt(buffer) {
     throw new Error("WebCrypto is missing; it needs https or localhost");
   }
 
+  // A browser hands back what File.arrayBuffer() returned, but WebCrypto in older
+  // Node versions refuses a buffer that came from another realm (a test runner, an
+  // iframe) and accepts a view of it, so pass one either way.
+  const bytes = ArrayBuffer.isView(buffer)
+    ? new Uint8Array(buffer.buffer, buffer.byteOffset, buffer.byteLength)
+    : new Uint8Array(buffer);
+
   const encoder = new TextEncoder();
   const key = await subtle.importKey(
     "raw",
@@ -36,7 +43,7 @@ async function decrypt(buffer) {
   const plain = await subtle.decrypt(
     { name: "AES-CTR", counter: encoder.encode(STATS_IV), length: 128 },
     key,
-    buffer
+    bytes
   );
 
   return new TextDecoder().decode(plain);

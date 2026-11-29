@@ -39,7 +39,11 @@ jobs:
         env:
           CI: true
 
+      # A fresh fork has no Pages site yet; this turns it on with this workflow as
+      # the source, so nothing has to be clicked in the repository settings.
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - uses: actions/upload-pages-artifact@v3
         with:
